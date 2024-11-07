@@ -1,0 +1,19 @@
+{
+    "name": "social-media-calendar-2025",
+    "version": "1.0.0",
+    "description": "Self hosted Ceros Experience",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "wh": "npx wrangler -help",
+        "wl": "npx wrangler pages project list",
+        "wc": "npx wrangler pages project create $1",
+        "wd": "npx wrangler pages deploy $1",
+        "wd-p": "npx wrangler pages deploy $BUILD_OUTPUT_DIRECTORY --project-name=$PROJECT_NAME"
+    },
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "wrangler": "^3.84.1"
+    }
+}
