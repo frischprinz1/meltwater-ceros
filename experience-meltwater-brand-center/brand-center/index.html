@@ -1,0 +1,512 @@
+
+<!doctype html>
+<html lang="en" class="view html5-player">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <!-- BEGIN CUSTOM HEAD HTML -->
+    <!-- END CUSTOM HEAD HTML -->
+
+        <base id="cerosBase">
+
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
+
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
+
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
+
+
+        <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="assets/webfont-1.6.3.js"></script>
+
+    <script type="text/javascript">
+        window.cerosContext = {
+        viewAssetsDomain    : '',
+            publicAssetsBaseUrl: 'assets/',
+            isEmbedded: top != window,
+            isVanityDomain: location.hostname !== 'view.ceros.com',
+            previewMode: false,
+            logging: {
+            emitDevWarnings : false,
+                modes: {
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
+                }
+            },
+            usePageSlugsInNavigation: false,
+            usePreviewBanner: false,
+            useDocumentLoadingSpinner: true,
+            analyticsApplicationKey: 'player',
+            analyticsMaxDwellTime: 1800,
+            analyticsUrl: '',
+            apiVersion: 'v1',
+            revalidateWithCore: false,
+
+            ajaxCaching: true,
+        mediaDomainMap: null,
+            rollbarPlayerAccessKey: '61d7450b926c4268b5f89b75862f33a9',
+            deploymentName: 'prod',
+            appVersion: 'release.8.14.23.6a9891c6fcd745652b13b568836877a91971226c',
+            rollbarMaxItems: 5,
+        isExported: true,
+            isStudio: false,
+
+            openGraphUrl: '',
+            accountSlug: 'meltwater',
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
+            appSlug: 'brand',
+            issueAliasSlug: 'brand-center',
+            issue: {"id":637616,"projectId":96239,"slug":"experience-629a393c5dd77","name":"Meltwater Brand Center","status":"published","creationDate":"2022-06-03T16:39:24.000Z","lastModifiedDate":"2024-08-08T20:04:30.000Z","deletionDate":null,"firstPublishedDate":"2022-06-13T13:40:38.000Z","wipExperienceVersionId":2453011,"publishedExperienceVersionId":4224097,"createdByMemberId":28691,"primaryIssueAliasId":891356,"firstPageThumbnailUrl":"\/\/media-s3-us-east-1.ceros.com\/meltwater\/studio-thumbnails\/page-629a393ae1095.jpg","importLinkShared":0,"lastPublishedDate":"2024-08-08T20:05:01.000Z","lastModifiedByMemberId":46629,"lastPublishedByMemberId":46629,"passwordProtected":0,"isSSOProtected":0,"auth0UserId":null,"isTemplate":0,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"en","lastUnpublishedDate":null,"lastUnpublishedByMemberId":null,"resourceId":"629a393c-c9a88c7bb1b31","title":"Meltwater Brand Center"},
+            docVersion: {"id":4224097,"experienceId":637616,"slug":"experience-version-66b524ebd0cc1","loadLowRes":1,"seoNoIndex":0,"googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media-s3-us-east-1.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-66b524ebd0cc1.js","themingBackgroundImageUri":null,"seoTitleKeywords":"","seoMetaKeywords":"","seoMetaDescription":"","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ebd0cd5","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/41dc0f29d181321734dc02b42df014fd\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ec1258e","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/df0f87a2476882e38033f8fb88e62cb5\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ec323bf","overrides":{"mobile":{"initiallyDisabled":false}},"initiallyDisabled":false,"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/ada0741c4a0c525990e745ffc083c976\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ec552d4","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/bd3231a4603bbe125dc1a2e025938d29\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ec84a47","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/ee28569d9e91312acb8a8844fe1c8a01\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ec9e30d","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/d9aaec0bfea5cf996249891b48911fa6\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"},{"uri":"\/v1\/account\/meltwater\/pages\/page-66b524ecc2718","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/08\/7da6be5097907bd17c8219d6d8233845\/page-thumbnail.jpg?imageOpt=1&crop=870,489,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2024-08-08T20:05:01.000Z","modificationDate":"2024-08-08T20:05:01.000Z","publishedDate":"2024-08-08T20:04:59.000Z","committedByMemberId":46629,"unsupportedBrowserRedirectUrl":"","ogTitle":"","ogDescription":"","ogImageUrl":null,"twitterTitle":"","twitterDescription":"","twitterImageUrl":null,"twitterHandle":"","lazyLoading":0,"tarExportUrl":null,"pageNamesInTitle":0,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":0,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"lineHeightCompatibility":"no_baseline_offset","playerServerSideRendering":"no_player_server_side_rendering","layoutSettings":{"layoutPrimarySetting":"device-type","maxTabletWidthBreakpoint":1280,"maxMobileWidthBreakpoint":800,"deviceTypeMissingVariantFallback":"desktop"},"carousel":{"enabled":0,"autoTransition":0,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":0,"swipeEnabled":0,"menuEnabled":0,"backgroundColor":"#282F34","menuFgColor":"#FFFFFF","menuBgColor":"#282F34","backgroundImage":null}},
+            fontManifest: {"Google|Montserrat|300|normal":{"familyName":"Montserrat","familyGuid":"Google|Montserrat","fontWeight":300,"fontStyle":"normal","unitsPerEm":1000,"ascent":800,"variantGuid":"Google|Montserrat|300|normal","variantName":"Light","cssFamilyName":"Montserrat","api":"Google"},"Google|Montserrat|400|normal":{"familyName":"Montserrat","familyGuid":"Google|Montserrat","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":800,"variantGuid":"Google|Montserrat|400|normal","variantName":"Normal","cssFamilyName":"Montserrat","api":"Google"},"Google|Montserrat|500|normal":{"familyName":"Montserrat","familyGuid":"Google|Montserrat","fontWeight":500,"fontStyle":"normal","unitsPerEm":1000,"ascent":800,"variantGuid":"Google|Montserrat|500|normal","variantName":"Medium","cssFamilyName":"Montserrat","api":"Google"},"Google|Roboto|400|normal":{"familyName":"Roboto","familyGuid":"Google|Roboto","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1536,"variantGuid":"Google|Roboto|400|normal","variantName":"Normal","cssFamilyName":"Roboto","api":"Google"},"Uploaded|5e4e7001-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight-Oblique","familyGuid":"Uploaded|5e4e36ad-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"Uploaded|5e4e7001-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light-oblique","cssFamilyName":"GTWalsheimProLight-Obl-00IMwQL5","cssFileURL":"fonts\/c2755c31-2af1-4e09-bf69-4a4296b956de\/gt-walsheim-light-oblique.css","api":"Uploaded","woffFileURL":null},"Uploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight","familyGuid":"Uploaded|5e674382-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"Uploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light","cssFamilyName":"GTWalsheimProLight-Gt--9tsaun87","cssFileURL":"fonts\/cc539d3c-acc7-45f3-b48f-00cb11bc4a0e\/gt-walsheim-light.css","api":"Uploaded","woffFileURL":null},"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBold","familyGuid":"Uploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-bold","cssFamilyName":"GTWalsheimProBold-Gt-w-c8I368Pk","cssFileURL":"fonts\/85fe5c24-3ccc-4143-b691-63631bd27d41\/gt-walsheim-bold.css","api":"Uploaded","woffFileURL":null},"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProMedium","familyGuid":"Uploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-medium","cssFamilyName":"GTWalsheimProMedium-Gt-yOW6hdWN","cssFileURL":"fonts\/ece39dba-56a9-424c-9e5f-b1084296b4a8\/gt-walsheim-medium.css","api":"Uploaded","woffFileURL":null},"Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProRegular","familyGuid":"Uploaded|61174bf9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":740,"variantGuid":"Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-regular","cssFamilyName":"GTWalsheimProRegular-G-u8gq0Pli","cssFileURL":"fonts\/1d2181e1-8b72-4166-9027-ada39eca4006\/gt-walsheim-regular.css","api":"Uploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
+            commerceSettings: {
+            panelWidth      : null,
+            panelHeight     : null,
+                productUrl: '',
+                shoppingCartUrl: '',
+            },
+                themeObj: {
+                arrowsEnabled    : false,
+                swipeEnabled     : false,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#282F34',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#282F34',
+                backgroundImage  :
+                        null
+
+                },
+            googleFontUrl: '',
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Gemma":false,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"AI Templates":true,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"Editor Free For Import":true,"Home Screen":true,"Seismic Integration":false,"Gemma in Admin":false,"New Selection Behavior":false,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":false,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":false,"Use Modern IpadOS Scrolling":true},
+            analyticsTrackers: {
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: true, accountId: '486-VOS-157' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
+            },
+
+        
+            useOptimizedJs: true,
+        };
+    </script>
+
+    <!--
+      DISPLAY SETTINGS
+    -->
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <meta name="monitor-signature" content="monitor:player:html5"/>
+
+    <title>Meltwater Brand Center</title>
+
+
+
+        <meta name="googlebot" content="indexifembedded"/>
+
+    <meta property="og:title" content="Meltwater Brand Center"/>
+        <meta property="og:image" content="media/41dc0f29d181321734dc02b42df014fd/page-thumbnail.jpg"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Meltwater Brand Center">
+    <meta name="twitter:description" content="">
+        <meta name="twitter:image" content="media/41dc0f29d181321734dc02b42df014fd/page-thumbnail.jpg">
+
+    <script language="Javascript" id="docversion-request-script">
+        window.docVersionRequest = window.jQuery.ajax({
+            url           : "media/experience-version-66b524ebd0cc1.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524ebd0cc1",
+            success       : window.jQuery.noop 
+        });
+    </script>
+
+    <!--
+      FONTS
+    -->
+
+
+    
+    <!-- BEGIN MARKETO INTEGRATION HTML -->
+    <script>
+        (function() {
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = true;
+            s.src = '//munchkin.marketo.net/munchkin.js';
+            //Makerto init was moved to MarketoAnalyticsTracker.js
+            document.getElementsByTagName('head')[0].appendChild(s);
+        })();
+    
+    </script>
+    <!-- END MARKETO INTEGRATION HTML -->
+
+
+
+    <script type="text/javascript">
+        window.cerosPlayerLoadStart = new Date();
+    </script>
+
+    <!--
+        Although the player itself no longer uses requirejs, users can still use requirejs with
+        the SDK. Therefore, we need to continue including it here... for now...
+    -->
+    <script
+        type="text/javascript"
+        crossorigin="anonymous"
+        src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js">
+    </script>
+
+    <script
+            type="text/javascript"
+            async
+            crossorigin="anonymous"
+            charset="UTF-8"
+            src="assets/player/applications/html5-player/bootstrap-optimized.a4daaa44ac1508ce49bf4cc8dc223de8.js">
+    </script>
+
+    <link rel="stylesheet" type="text/css"
+          href="assets/player/applications/html5-player/css/html5-player.d49f9be6cc3478bf04d0b012fccd3fe9.css"/>
+
+    <style>
+        body {
+            background-color: #282F34;
+        }
+
+        body:-ms-fullscreen::-ms-backdrop {
+            background-color: #282F34;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <noscript>
+        
+            <div class="page"><img src="media/211dccaa7252d5f6ff1a716bfae45441/processed-svg-image.svg" alt=""  class="image-component"/>
+<img src="media/92726cbc8e0ad91c0768ab6160f1d25d/arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/92726cbc8e0ad91c0768ab6160f1d25d/arrow-icon.svg" alt=""  class="image-component"/>
+<p class="text-component">Click to get started</p>
+<p class="text-component">Let's get started</p>
+<p class="text-component">Meltwater
+Brand Center</p>
+<p class="text-component">2024  |  Last Updated 08.02.2024  </p>
+<p class="text-component">Illustrations</p>
+<p class="text-component">Photography</p>
+<p class="text-component">Brand Icons</p>
+<p class="text-component">Email Signature</p>
+<p class="text-component">Templates</p>
+<p class="text-component">Logos  |  Colors  |  Fonts</p>
+<p class="text-component">Social Media Guidelines</p>
+<p class="text-component">Brand Guidelines</p>
+<p class="text-component">Contact Us</p>
+<p class="text-component">Need Help?</p>
+<img src="media/2bf786b980e2d42f8058dfe3cf418714/x-icon.svg" alt=""  class="image-component"/>
+<img src="media/55a9b485b79ce6b26531c7a9caef2bbf/hamburger-menu-icon.svg" alt=""  class="image-component"/>
+<img src="media/d37fceebe2ccbd59cf820d8304f075fa/1605276-meltwatereyeblink1080x1080w-040523-full.gif" alt=""  class="image-component"/>
+<img src="media/71c95a3be5c6f7f4bee307a9a4c4c97d/processed-svg-eyecon.svg" alt=""  class="image-component"/></div>
+            <div class="page"><img src="media/2c721335e4aa997a4d66164dbaa55fd9/image-full.png" alt=""  class="image-component"/>
+<img src="media/2c721335e4aa997a4d66164dbaa55fd9/image-full.png" alt=""  class="image-component"/>
+<img src="media/6429e015fbb3a1da3d5094002a205d73/image-full.png" alt=""  class="image-component"/>
+<img src="media/6429e015fbb3a1da3d5094002a205d73/image-full.png" alt=""  class="image-component"/>
+<p class="text-component">VIEW</p>
+<p class="text-component">The do's & don'ts of social media and press posting. 
+
+View our updated social media guidelines to help keep everyone sharing respectfully.
+</p>
+<p class="text-component">Social Media & Press Policy</p>
+<p class="text-component">Our visual identity. 
+
+This guide defines our brand look & feel including our brand colors, fonts, photography guidelines and more. This is a great resource to share with vendors to keep creative materials aligned with our brand.</p>
+<p class="text-component">Brand Style Guide</p>
+<p class="text-component">DOWNLOAD</p>
+<p class="text-component">Our messaging document.
+
+Here you will find the foundation for our brand. 
+It includes everything from 
+our Company Vision & Mission to our Brand Personality 
+& Tone of Voice.</p>
+<p class="text-component">Brand Platform</p>
+<p class="text-component">Brand Guidelines</p>
+<img src="media/90fe5871d6ae882c687d5d56728cb84c/processed-svg-image.svg" alt=""  class="image-component"/>
+<p class="text-component">DOWNLOAD</p></div>
+            <div class="page"><img src="media/24af2a8b30ee1262831b0d5239d01306/image-full.png" alt=""  class="image-component"/>
+<img src="media/224031243b55abf36b5de58b868da759/image-full.png" alt=""  class="image-component"/>
+<img src="media/e65539f1364ffe138731510928b58557/screenshot-2024-02-09-at-8-17-08-am-full.png" alt=""  class="image-component"/>
+<p class="text-component">Download</p>
+<p class="text-component">Download the policy below to inform your teams of the current rules for social 
+and press posting.</p>
+<p class="text-component">Watch VIDEO</p>
+<img src="media/b60964bf077e072a921bd7f6776b04bd/screenshot-2024-02-09-at-8-08-48-am-full.png" alt=""  class="image-component"/>
+<p class="text-component">Watch the video below to learn your responsiblity as a Meltwater employee when posting on social. 
+Then download the policy to keep it top of mind!</p>
+<p class="text-component">Social Media Guidelines Video</p>
+<img src="media/823a3a6508693b2946d9cebfbc93150e/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/5df5e7c1c6ee8f21fed4e50cf47865b3/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<p class="text-component">Social Media & Press Policy</p>
+<img src="media/a860fa3a101f94d2c259376d0d79161b/processed-svg-image.svg" alt=""  class="image-component"/>
+<p class="text-component">Social Media & Press Policy </p></div>
+            <div class="page"><img src="media/24af2a8b30ee1262831b0d5239d01306/image-full.png" alt=""  class="image-component"/>
+<img src="media/224031243b55abf36b5de58b868da759/image-full.png" alt=""  class="image-component"/>
+<p class="text-component">Download Fonts</p>
+<p class="text-component">Aa</p>
+<p class="text-component">GT Walsheim Pro Light ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789</p>
+<p class="text-component">Aa</p>
+<p class="text-component">GT Walsheim Pro Regular
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789</p>
+<p class="text-component">Aa</p>
+<p class="text-component">GT Walsheim Pro Medium
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789</p>
+<p class="text-component">Aa</p>
+<p class="text-component">GT Walsheim Pro Bold
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+abcdefghijklmnopqrstuvwxyz
+0123456789</p>
+<p class="text-component">GT Walsheim Pro is our brand font. What’s great about this font is it strikes a perfect balance between sleek and impactful. 
+
+There are four main font weights that are used in Meltwater branded assets. The main weights 
+we use are Light and Regular. The Medium and Bold should only be used for important headlines 
+or titles.
+</p>
+<p class="text-component">Typefaces</p>
+<p class="text-component">White</p>
+<p class="text-component">#FFFFFF
+R255 G255 B255
+C0 M0 Y0 K0</p>
+<p class="text-component">Grey</p>
+<p class="text-component">#EAEAEA
+R234 G234 B234
+C7 M5 Y5 K0
+Pantone 656 C</p>
+<p class="text-component">Charcoal</p>
+<p class="text-component">#4C4D4F
+R76 G77 B79
+C0 M0 Y0 K85
+Pantone 7540 C</p>
+<p class="text-component">Black</p>
+<p class="text-component">#000000
+R0 G0 B0
+C75 M68 Y67 K90</p>
+<p class="text-component">Light Gold</p>
+<p class="text-component">#FCFCCC
+R252 G252 B204
+C2 M0 Y24 K0
+Pantone 0131 C</p>
+<p class="text-component">Light Orange</p>
+<p class="text-component">#FFDDCC
+R255 G221 B204
+C0 M15 Y26 K5
+Pantone 475C</p>
+<p class="text-component">Light Purple</p>
+<p class="text-component">#F0D4EC
+R240 G212 B236
+C2 M14 Y0 K0
+Pantone 7436C</p>
+<p class="text-component">Light Teal</p>
+<p class="text-component">#C4F4F4
+R196 G244 B244
+C20 M0 Y7 K0
+Pantone 317 C</p>
+<p class="text-component">Secondary Palette</p>
+<p class="text-component">Gold</p>
+<p class="text-component">#FFCC01
+R255 G204 B1
+C0 M19 Y100 K0
+Pantone 012 C</p>
+<p class="text-component">Orange</p>
+<p class="text-component">#ff6221
+R242 G100 B42
+C0 M76 Y94 K0
+Pantone 165 C</p>
+<p class="text-component">Purple</p>
+<p class="text-component">#B627A1
+R182 G39 B161
+C35 M95 Y0 K0
+Pantone 247 C</p>
+<p class="text-component">Meltwater Teal</p>
+<p class="text-component">#28bbbb
+R40 G187 B187
+C74 M0 Y30 K0
+Pantone 3252 C
+RAL 200 70 35</p>
+<p class="text-component">Primary Palette</p>
+<p class="text-component">Brand Colors</p>
+<img src="media/7678dae9cfd3e15272bc1898fc29d935/powerupday-logo-full.png" alt=""  class="image-component"/>
+<img src="media/a28d28a4fee00a9a69cb5d25ace79951/women-in-tech-logo-full.png" alt=""  class="image-component"/>
+<p class="text-component">Download</p>
+<p class="text-component">Organization Logos</p>
+<img src="media/1ce2773df59687357dd1b40e1565badb/owler-logo-full.png" alt=""  class="image-component"/>
+<p class="text-component">Download</p>
+<p class="text-component">Subsidiary Logos</p>
+<p class="text-component">Download</p>
+<img src="media/8c93bf80c46a29d9d3bf8d9d59dc0998/mw-logo-white-stacked-full.png" alt=""  class="image-component"/>
+<img src="media/f6b0673be5e807fe186dd95ae74100a7/mw-logo-white-landscape-full.png" alt=""  class="image-component"/>
+<img src="media/0dff8ae6ab20b569ce9f915a6eb43333/mw-logo-charcoal-stacked-full.png" alt=""  class="image-component"/>
+<img src="media/30cd920a426d4e01bffa79f4a2ba2d23/mw-logo-charcoal-landscape-full.png" alt=""  class="image-component"/>
+<img src="media/e5d3f0aebc6b1c569867c24087da7b4c/mw-logo-blue-stacked-full.png" alt=""  class="image-component"/>
+<img src="media/c7a9f7f54c539dd1ee9cbd9160e721fd/mw-logo-blue-landscape-full.png" alt=""  class="image-component"/>
+<p class="text-component">Meltwater Logos</p>
+<p class="text-component">Brand Logos</p>
+<img src="media/80946c0908e0cece4ddaaf52239fae22/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/8615d329f63a01cb375d955091f36234/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<p class="text-component">Logos, Colors & Fonts</p>
+<img src="media/6b8213f6d990e8b8cfb81a1dd97d8f8b/processed-svg-image.svg" alt=""  class="image-component"/>
+<img src="media/b78152335574e9b27ba9fc8f96914558/cmo-circle-logo-stacked-rgb-01-full.png" alt=""  class="image-component"/></div>
+            <div class="page"><img src="media/deada07ebe5e1846722a49a76e864526/image-full.png" alt=""  class="image-component"/>
+<img src="media/333f1c5b1630729083121ef78806c0b8/image-full.png" alt=""  class="image-component"/>
+<img src="media/4c50675ff43782d3fdd96915da67684d/image-full.png" alt=""  class="image-component"/>
+<p class="text-component">Explore All Photography</p>
+<img src="media/34e6974b2e7aae10ad4735283f9d7cb4/austin-full.jpeg" alt=""  class="image-component"/>
+<p class="text-component">Locations</p>
+<img src="media/afe428349cff78b15d06b0689583fdda/industry-education-openingimage-sm-full.png" alt=""  class="image-component"/>
+<p class="text-component">Styled Photography</p>
+<img src="media/85f6abd4adaa8c6251c74f36fdd0ff32/20220126-meltwater-conference-room-0282-full.jpg" alt=""  class="image-component"/>
+<p class="text-component">Employee Photography</p>
+<img src="media/a5690daa53b6535e56f76c77fbe29f43/website-explore-screen-full.jpg" alt=""  class="image-component"/>
+<p class="text-component">Styled Product Screens</p>
+<img src="media/753c890e7fb7088029f1dca63c3dcf0d/one-suite-to-grow-your-business-1400x900-full.png" alt=""  class="image-component"/>
+<p class="text-component">Product Screens</p>
+<img src="media/86ea6e7bd6918a7c8cc536062c7ef83a/processed-svg-new-icon-sheet-educate.svg" alt=""  class="image-component"/>
+<img src="media/866cf7ccb772e3b3ebb2d113b1f81bd7/processed-svg-new-icon-sheet-target.svg" alt=""  class="image-component"/>
+<img src="media/a4d4d05157c14d804af8c0733516847b/processed-svg-new-icon-sheet-listen.svg" alt=""  class="image-component"/>
+<img src="media/da73955a397fb010ebc14a84ab5267fd/processed-svg-new-icon-sheet-voice.svg" alt=""  class="image-component"/>
+<p class="text-component">Icons</p>
+<p class="text-component">Browse branded photography for 
+our sub brand Klear.</p>
+<p class="text-component">Represent your city with these stunning cityscapes.</p>
+<p class="text-component">Add some pops of life to your presentation with our brand 
+photography library.</p>
+<p class="text-component">Need some employee photos? Here's where to look!</p>
+<p class="text-component">Bring the Meltwater Suite 
+to life by showing our tools 
+in action on various screens and in office settings.</p>
+<p class="text-component">Showcase the Meltwater Suite with stylized 
+product screens.</p>
+<p class="text-component">Add some color to your presentations with our brand icon library.</p>
+<p class="text-component">Icons & Photography</p>
+<img src="media/a2a70eaf0f46eefa266b341726846bad/processed-svg-image.svg" alt=""  class="image-component"/></div>
+            <div class="page"><img src="media/cccd079476553b76739fc2438fd87af6/rectangle-1-copy-4-full.png" alt=""  class="image-component"/>
+<img src="media/cccd079476553b76739fc2438fd87af6/rectangle-1-copy-4-full.png" alt=""  class="image-component"/>
+<img src="media/d34f8b72a87c0cec74ad3e817d0072f4/ellipse-1-copy-full.png" alt=""  class="image-component"/>
+<img src="media/d34f8b72a87c0cec74ad3e817d0072f4/ellipse-1-copy-full.png" alt=""  class="image-component"/>
+<p class="text-component">Social Media templates for you to post with on your 
+personal accounts. Don't forget to use #meltwaterlife !</p>
+<img src="media/cf5ebb9bda705fcf764711f0e9a4676c/linkedin-full.png" alt=""  class="image-component"/>
+<img src="media/e6e8734e426c631b367b63b36744f556/twitter-full.png" alt=""  class="image-component"/>
+<img src="media/4687fc6b818b47db32ba9b6ccfb16ba8/instagram-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Templates</p>
+<p class="text-component">View Templates</p>
+<p class="text-component">Photoshop templates for the advanced 
+marketer looking to create branded assets</p>
+<img src="media/1bc09ef26b2a455f15aeeef527d0d667/4-42212-adobe-photoshop-logo-adobe-systems-coreldraw-photography-transparent-full.png" alt=""  class="image-component"/>
+<p class="text-component">Canva templates to easily create 
+branded digital ads
+</p>
+<img src="media/d3cc73b6d6a30057655e23a50ec74ef4/canva-logo-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Templates</p>
+<p class="text-component">Design Templates</p>
+<p class="text-component">Microsoft Word print-friendly letterhead 
+for official Meltwater documents</p>
+<img src="media/493c8777d0ec49baca3f5637602afb5d/microsoft-word-simbolo-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Letterhead</p>
+<p class="text-component">Google Doc digital-friendly letterhead 
+for Meltwater documents</p>
+<img src="media/39902bf5e0a409b6441f971692276366/google-docs-logo-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Letterhead</p>
+<p class="text-component">Google Slide template for easily accessible 
+branded presentation slides</p>
+<img src="media/2f60f8b92bfb1e74a36d44c56f56fa70/61447d8b5953a50004ee16de-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Slides</p>
+<p class="text-component">Microsoft PowerPoint presentation template 
+for branded presentations
+</p>
+<img src="media/66848b76b1c15bcf934a1c9d8ebb1026/powerpoint-logo-full.png" alt=""  class="image-component"/>
+<p class="text-component">View Slides</p>
+<p class="text-component">Corporate Templates</p>
+<p class="text-component">Templates</p>
+<img src="media/31b0bd445cb8ec2a3d585c683a69bca6/processed-svg-image.svg" alt=""  class="image-component"/></div>
+            <div class="page"><img src="media/2c721335e4aa997a4d66164dbaa55fd9/image-full.png" alt=""  class="image-component"/>
+<img src="media/2c721335e4aa997a4d66164dbaa55fd9/image-full.png" alt=""  class="image-component"/>
+<img src="media/6429e015fbb3a1da3d5094002a205d73/image-full.png" alt=""  class="image-component"/>
+<img src="media/6429e015fbb3a1da3d5094002a205d73/image-full.png" alt=""  class="image-component"/>
+<img src="media/1721fd69d408d854de00cae3f0595b61/office-background-full.png" alt=""  class="image-component"/>
+<img src="media/8870ea8e6bc5dc5d09a4f3f788f92b38/zoom-bg-orage-1920-1080-full.png" alt=""  class="image-component"/>
+<img src="media/ca99fedf163c5ac494e568bfcff5d20f/zoom-bg-yellow-1920-1080-full.png" alt=""  class="image-component"/>
+<img src="media/9e715efcb255566f6976d28085d52072/zoom-bg-purple-1920-1080-full.png" alt=""  class="image-component"/>
+<img src="media/3ebfc75b4fdbad99de19af7b62152f03/zoom-bg-teal-1920-1080-full.png" alt=""  class="image-component"/>
+<img src="media/e40a0503ac91316e480a4ec08f18d550/zoom-bg-white-1920-1080-full.png" alt=""  class="image-component"/>
+<p class="text-component">Zoom Backgrounds</p>
+<p class="text-component">Download BAckgrounds</p>
+<img src="media/f0f03e59e79e7a552cdfca9a56309f72/6384509-full.png" alt=""  class="image-component"/>
+<p class="text-component">LinkedIn Header & Post</p>
+<p class="text-component">Social Media Assets</p>
+<p class="text-component">Download Social Assets</p>
+<img src="media/20afe3b3a5f161de17b89723b61f402a/mcommunity-banner-1-full.png" alt=""  class="image-component"/>
+<img src="media/93933f5cd109bcbe821edd4910ade6c8/mcommunity-banner-2-full.png" alt=""  class="image-component"/>
+<img src="media/d46a57fe40b14f13dbf75bd27ccd829a/g2-top-email-signature-2024-1-full.png" alt=""  class="image-component"/>
+<img src="media/c7a9f7f54c539dd1ee9cbd9160e721fd/mw-logo-blue-landscape-full.png" alt=""  class="image-component"/>
+<p class="text-component">T: +1 888 555 1234 | LinkedIn | Twitter</p>
+<p class="text-component">Title</p>
+<p class="text-component">pronoun/prounoun</p>
+<p class="text-component">Firstname Lastname</p>
+<p class="text-component">Email Signature Banners</p>
+<p class="text-component">Download Banners</p>
+<p class="text-component">Here you will find the first brand assets you will need to get started at Meltwater.</p>
+<p class="text-component">Employee Assets</p>
+<img src="media/869b664b1232613d833bf11635ebb5f9/processed-svg-image.svg" alt=""  class="image-component"/>
+<img src="media/0071826e61fa844cb0353f1c6ed87d55/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/7ca132d314e1ac99f48bfc77bfc897cb/processed-svg-arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/3b7c96141959364db88ecbdcff479ec0/g2-top-email-signature-2024-2-full.png" alt=""  class="image-component"/></div>
+    </noscript>
+
+
+<div id="main"></div>
+<div id="backgroundContainer"></div>
+
+
+    <!-- BEGIN CUSTOM HTML -->
+    <script>
+$("link[rel='shortcut icon']").attr('href','https://www.meltwater.com/favicon.ico')
+</script>
+    <!-- END CUSTOM HTML -->
+
+
+
+    <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
+</body>
+</html>

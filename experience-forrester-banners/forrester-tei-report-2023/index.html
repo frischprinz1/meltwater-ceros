@@ -1,0 +1,269 @@
+
+<!doctype html>
+<html lang="en" class="view html5-player">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <!-- BEGIN CUSTOM HEAD HTML -->
+    <!-- END CUSTOM HEAD HTML -->
+
+        <base id="cerosBase">
+
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
+
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
+
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
+
+
+        <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="assets/webfont-1.6.3.js"></script>
+
+    <script type="text/javascript">
+        window.cerosContext = {
+        viewAssetsDomain    : '',
+            publicAssetsBaseUrl: 'assets/',
+            isEmbedded: top != window,
+            isVanityDomain: location.hostname !== 'view.ceros.com',
+            previewMode: false,
+            logging: {
+            emitDevWarnings : false,
+                modes: {
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
+                }
+            },
+            usePageSlugsInNavigation: false,
+            usePreviewBanner: false,
+            useDocumentLoadingSpinner: true,
+            analyticsApplicationKey: 'player',
+            analyticsMaxDwellTime: 1800,
+            analyticsUrl: '',
+            apiVersion: 'v1',
+            revalidateWithCore: false,
+
+            ajaxCaching: true,
+        mediaDomainMap: null,
+            rollbarPlayerAccessKey: '5a0bfa1f72824a2eaef56e175f59ba24',
+            deploymentName: 'prod',
+            appVersion: 'release.8.14.25.f9505ad8accfbcf54dea59d93ec7b730f1324fea',
+            rollbarMaxItems: 5,
+        isExported: true,
+            isStudio: false,
+
+            openGraphUrl: '',
+            accountSlug: 'meltwater',
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
+            appSlug: 'forrester-tei-report',
+            issueAliasSlug: 'forrester-tei-report-2023',
+            issue: {"id":756247,"projectId":101712,"slug":"experience-640917be7c936","name":"Forrester TEI Report 2023","status":"published","creationDate":"2023-03-08T23:18:22.000Z","lastModifiedDate":"2023-05-16T03:23:06.000Z","deletionDate":null,"firstPublishedDate":"2023-03-08T23:27:21.000Z","wipExperienceVersionId":3024967,"publishedExperienceVersionId":3185749,"createdByMemberId":28696,"primaryIssueAliasId":1057072,"firstPageThumbnailUrl":"\/\/media-s3-us-east-1.ceros.com\/meltwater\/studio-thumbnails\/page-640917be3c32c.jpg","importLinkShared":0,"lastPublishedDate":"2023-05-16T03:23:10.000Z","lastModifiedByMemberId":28695,"lastPublishedByMemberId":28695,"passwordProtected":0,"isSSOProtected":0,"auth0UserId":null,"isTemplate":0,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"en","lastUnpublishedDate":null,"lastUnpublishedByMemberId":null,"resourceId":"640917be-c5ee4420af0d4","title":"Forrester TEI Report 2023"},
+            docVersion: {"id":3185749,"experienceId":756247,"slug":"experience-version-6462f71e3304c","loadLowRes":1,"seoNoIndex":0,"googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media-s3-us-east-1.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-6462f71e3304c.js","themingBackgroundImageUri":null,"seoTitleKeywords":"","seoMetaKeywords":null,"seoMetaDescription":"","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/meltwater\/pages\/page-6462f71e33063","initiallyDisabled":false,"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2023\/05\/16\/f2af4914d3a899b4c4fefbaaeb935a66\/page-thumbnail.jpg?imageOpt=1&crop=870,326,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2023-05-16T03:23:10.000Z","modificationDate":"2023-05-16T03:23:10.000Z","publishedDate":"2023-05-16T03:23:10.000Z","committedByMemberId":28695,"unsupportedBrowserRedirectUrl":"","ogTitle":"","ogDescription":"","ogImageUrl":null,"twitterTitle":"","twitterDescription":"","twitterImageUrl":null,"twitterHandle":"","lazyLoading":0,"tarExportUrl":null,"pageNamesInTitle":0,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":1,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"lineHeightCompatibility":"no_baseline_offset","playerServerSideRendering":"no_player_server_side_rendering","layoutSettings":{"layoutPrimarySetting":null,"maxTabletWidthBreakpoint":null,"maxMobileWidthBreakpoint":null,"deviceTypeMissingVariantFallback":null},"carousel":{"enabled":0,"autoTransition":0,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":1,"swipeEnabled":0,"menuEnabled":0,"backgroundColor":"#FFFFFF","menuFgColor":"#FFFFFF","menuBgColor":"#000000","backgroundImage":null}},
+            fontManifest: {"Google|Roboto|400|normal":{"familyName":"Roboto","familyGuid":"Google|Roboto","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1536,"variantGuid":"Google|Roboto|400|normal","variantName":"Normal","cssFamilyName":"Roboto","api":"Google"},"Uploaded|5e4e7001-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight-Oblique","familyGuid":"Uploaded|5e4e36ad-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"Uploaded|5e4e7001-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light-oblique","cssFamilyName":"GTWalsheimProLight-Obl-00IMwQL5","cssFileURL":"fonts\/c2755c31-2af1-4e09-bf69-4a4296b956de\/gt-walsheim-light-oblique.css","api":"Uploaded","woffFileURL":null},"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBold","familyGuid":"Uploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-bold","cssFamilyName":"GTWalsheimProBold-Gt-w-c8I368Pk","cssFileURL":"fonts\/85fe5c24-3ccc-4143-b691-63631bd27d41\/gt-walsheim-bold.css","api":"Uploaded","woffFileURL":null},"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProMedium","familyGuid":"Uploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-medium","cssFamilyName":"GTWalsheimProMedium-Gt-yOW6hdWN","cssFileURL":"fonts\/ece39dba-56a9-424c-9e5f-b1084296b4a8\/gt-walsheim-medium.css","api":"Uploaded","woffFileURL":null},"Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProRegular","familyGuid":"Uploaded|61174bf9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":740,"variantGuid":"Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-regular","cssFamilyName":"GTWalsheimProRegular-G-u8gq0Pli","cssFileURL":"fonts\/1d2181e1-8b72-4166-9027-ada39eca4006\/gt-walsheim-regular.css","api":"Uploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
+            commerceSettings: {
+            panelWidth      : null,
+            panelHeight     : null,
+                productUrl: '',
+                shoppingCartUrl: '',
+            },
+                themeObj: {
+                arrowsEnabled    : true,
+                swipeEnabled     : false,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#000000',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#FFFFFF',
+                backgroundImage  :
+                        null
+
+                },
+            googleFontUrl: '',
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Gemma":false,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"AI Templates":false,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"Editor Free For Import":true,"Home Screen":true,"Seismic Integration":false,"Gemma in Admin":false,"New Selection Behavior":false,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":true,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":false,"Use Modern IpadOS Scrolling":true},
+            analyticsTrackers: {
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: true, accountId: '486-VOS-157' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
+            },
+
+        
+            useOptimizedJs: true,
+        };
+    </script>
+
+    <!--
+      DISPLAY SETTINGS
+    -->
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <meta name="monitor-signature" content="monitor:player:html5"/>
+
+    <title>Forrester TEI Report 2023</title>
+
+
+
+        <meta name="googlebot" content="indexifembedded"/>
+
+    <meta property="og:title" content="Forrester TEI Report 2023"/>
+        <meta property="og:image" content="media/f2af4914d3a899b4c4fefbaaeb935a66/page-thumbnail.jpg"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Forrester TEI Report 2023">
+    <meta name="twitter:description" content="">
+        <meta name="twitter:image" content="media/f2af4914d3a899b4c4fefbaaeb935a66/page-thumbnail.jpg">
+
+    <script language="Javascript" id="docversion-request-script">
+        window.docVersionRequest = window.jQuery.ajax({
+            url           : "media/experience-version-6462f71e3304c.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_meltwater_document_versions_experience_version_6462f71e3304c",
+            success       : window.jQuery.noop 
+        });
+    </script>
+
+    <!--
+      FONTS
+    -->
+
+
+    
+    <!-- BEGIN MARKETO INTEGRATION HTML -->
+    <script>
+        (function() {
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = true;
+            s.src = '//munchkin.marketo.net/munchkin.js';
+            //Makerto init was moved to MarketoAnalyticsTracker.js
+            document.getElementsByTagName('head')[0].appendChild(s);
+        })();
+    
+    </script>
+    <!-- END MARKETO INTEGRATION HTML -->
+
+
+
+    <script type="text/javascript">
+        window.cerosPlayerLoadStart = new Date();
+    </script>
+
+    <!--
+        Although the player itself no longer uses requirejs, users can still use requirejs with
+        the SDK. Therefore, we need to continue including it here... for now...
+    -->
+    <script
+        type="text/javascript"
+        crossorigin="anonymous"
+        src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js">
+    </script>
+
+    <script
+            type="text/javascript"
+            async
+            crossorigin="anonymous"
+            charset="UTF-8"
+            src="assets/player/applications/html5-player/bootstrap-optimized.7820c7f582d8f3d043d110e7e6b343b6.js">
+    </script>
+
+    <link rel="stylesheet" type="text/css"
+          href="assets/player/applications/html5-player/css/html5-player.b2cf82e15ff2e0530dacd6de249f51f8.css"/>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+        }
+
+        body:-ms-fullscreen::-ms-backdrop {
+            background-color: #FFFFFF;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <noscript>
+        
+            <div class="page"><p class="text-component">“Meltwater helped us to track our influencer marketing efforts. This process saves a lot of money and communication because we are no longer wasting our money on bad quality influencers.”</p>
+<p class="text-component">— Market insights, brand department,
+high-tech</p>
+<img src="media/62e53160a2ffb0827c699f8a59dc2185/forrester-white-rgb-narrow-full.png" alt=""  class="image-component"/>
+<img src="media/32bdcb1e03d97a7d28b6147294b3edfa/image-full.png" alt=""  class="image-component"/>
+<p class="text-component">in influencer marketing investment</p>
+<p class="text-component"></p>
+<p class="text-component">20% Savings</p>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/e8c2b843b1da02457814c2f62789fc01/processed-svg-right-arrow-icon.svg" alt=""  class="image-component"/>
+<img src="media/55337243d848b6f34d0bbc2f1389cdff/processed-svg-left-arrow-icon.svg" alt=""  class="image-component"/>
+<p class="text-component">25% reduction </p>
+<p class="text-component">in manual screening, reporting, and analysis time per week</p>
+<p class="text-component">“Before Meltwater, reporting was very manual. Pulling the clips alone sometimes could take several days. Now we have the dashboard for reporting where we can send links, annotate, and add comments to it.”</p>
+<p class="text-component">— Vice president, global corporate media relations, healthcare</p>
+<img src="media/d406caf925e16b4d6457e46fe01bd8fb/image-full.png" alt=""  class="image-component"/>
+<img src="media/90430d15a56614fb6f44ffda5f11f72c/image-full.png" alt=""  class="image-component"/>
+<img src="media/90430d15a56614fb6f44ffda5f11f72c/image-full.png" alt=""  class="image-component"/>
+<p class="text-component">$300,000 gained</p>
+<p class="text-component"></p>
+<img src="media/2123939797ff3f2ca00e7fd0d961116b/processed-svg-chat-bubble-icon.svg" alt=""  class="image-component"/>
+<p class="text-component">
+
+"Having the Meltwater platform and learning how to use it and being able to pull the objective data on our own has been super helpful."</p>
+<p class="text-component">— Director, global communications, high-tech</p>
+<p class="text-component">annually in employee productivity</p>
+<img src="media/178175a863e3f233434a380916b5381e/increase-full.png" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<img src="media/90af352428512735aa84f023a5e1d549/circle-icon.svg" alt=""  class="image-component"/>
+<p class="text-component"></p></div>
+    </noscript>
+
+
+<div id="main"></div>
+<div id="backgroundContainer"></div>
+
+
+    <!-- BEGIN CUSTOM HTML -->
+    
+    <!-- END CUSTOM HTML -->
+
+
+
+    <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
+</body>
+</html>
