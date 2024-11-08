@@ -1,0 +1,412 @@
+
+<!doctype html>
+<html lang="en" class="view html5-player">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <!-- BEGIN CUSTOM HEAD HTML -->
+    <!-- END CUSTOM HEAD HTML -->
+
+        <base id="cerosBase">
+
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
+
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
+
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
+
+
+        <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="assets/webfont-1.6.3.js"></script>
+
+    <script type="text/javascript">
+        window.cerosContext = {
+        viewAssetsDomain    : '',
+            publicAssetsBaseUrl: 'assets/',
+            isEmbedded: top != window,
+            isVanityDomain: location.hostname !== 'view.ceros.com',
+            previewMode: false,
+            logging: {
+            emitDevWarnings : false,
+                modes: {
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
+                }
+            },
+            usePageSlugsInNavigation: false,
+            usePreviewBanner: false,
+            useDocumentLoadingSpinner: true,
+            analyticsApplicationKey: 'player',
+            analyticsMaxDwellTime: 1800,
+            analyticsUrl: '',
+            apiVersion: 'v1',
+            revalidateWithCore: false,
+
+            ajaxCaching: true,
+        mediaDomainMap: null,
+            rollbarPlayerAccessKey: '5a0bfa1f72824a2eaef56e175f59ba24',
+            deploymentName: 'prod',
+            appVersion: 'release.8.14.25.f9505ad8accfbcf54dea59d93ec7b730f1324fea',
+            rollbarMaxItems: 5,
+        isExported: true,
+            isStudio: false,
+
+            openGraphUrl: '',
+            accountSlug: 'meltwater',
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
+            appSlug: 'meltwater-blog-micro-content',
+            issueAliasSlug: 'reporting-funnel-stages',
+            issue: {"id":808067,"projectId":116549,"slug":"experience-64937f1668a9b","name":"MW - Reporting (Funnel Stages)","status":"published","creationDate":"2023-06-21T22:52:06.000Z","lastModifiedDate":"2023-07-11T19:45:31.000Z","deletionDate":null,"firstPublishedDate":"2023-07-11T17:48:04.000Z","wipExperienceVersionId":3274728,"publishedExperienceVersionId":3314769,"createdByMemberId":28690,"primaryIssueAliasId":1141630,"firstPageThumbnailUrl":"\/\/media-s3-us-east-1.ceros.com\/meltwater\/studio-thumbnails\/page-64937f15dcd92.jpg","importLinkShared":0,"lastPublishedDate":"2023-07-11T19:45:40.000Z","lastModifiedByMemberId":28690,"lastPublishedByMemberId":28690,"passwordProtected":0,"isSSOProtected":0,"auth0UserId":null,"isTemplate":0,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"en","lastUnpublishedDate":null,"lastUnpublishedByMemberId":null,"resourceId":"64937f16-c2d860f76464b","title":"MW - Reporting (Funnel Stages)"},
+            docVersion: {"id":3314769,"experienceId":808067,"slug":"experience-version-64adb164725fa","loadLowRes":1,"seoNoIndex":0,"googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media-s3-us-east-1.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-64adb164725fa.js","themingBackgroundImageUri":null,"seoTitleKeywords":"","seoMetaKeywords":"","seoMetaDescription":"","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/meltwater\/pages\/page-64adb1647260b","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2023\/07\/11\/1df3e0a873df22e10241aa24c7f3c405\/page-thumbnail.jpg?imageOpt=1&crop=680,493,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2023-07-11T19:45:40.000Z","modificationDate":"2023-07-11T19:45:40.000Z","publishedDate":"2023-07-11T19:45:40.000Z","committedByMemberId":28690,"unsupportedBrowserRedirectUrl":"","ogTitle":"","ogDescription":"","ogImageUrl":null,"twitterTitle":"","twitterDescription":"","twitterImageUrl":null,"twitterHandle":"","lazyLoading":0,"tarExportUrl":null,"pageNamesInTitle":0,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":0,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"lineHeightCompatibility":"no_baseline_offset","playerServerSideRendering":"no_player_server_side_rendering","layoutSettings":{"layoutPrimarySetting":"device-type","maxTabletWidthBreakpoint":1280,"maxMobileWidthBreakpoint":800,"deviceTypeMissingVariantFallback":"mobile"},"carousel":{"enabled":0,"autoTransition":0,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":1,"swipeEnabled":1,"menuEnabled":0,"backgroundColor":"#FFFFFF","menuFgColor":"#FFFFFF","menuBgColor":"#000000","backgroundImage":null}},
+            fontManifest: {"Google|Archivo Black|400|normal":{"familyName":"Archivo Black","familyGuid":"Google|Archivo Black","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":800,"variantGuid":"Google|Archivo Black|400|normal","variantName":"Normal","cssFamilyName":"Archivo Black","api":"Google"},"Google|Gothic A1|300|normal":{"familyName":"Gothic A1","familyGuid":"Google|Gothic A1","fontWeight":300,"fontStyle":"normal","unitsPerEm":1024,"ascent":817,"variantGuid":"Google|Gothic A1|300|normal","variantName":"Light","cssFamilyName":"Gothic A1","api":"Google"},"Google|Gothic A1|400|normal":{"familyName":"Gothic A1","familyGuid":"Google|Gothic A1","fontWeight":400,"fontStyle":"normal","unitsPerEm":1024,"ascent":817,"variantGuid":"Google|Gothic A1|400|normal","variantName":"Normal","cssFamilyName":"Gothic A1","api":"Google"},"Google|Gothic A1|500|normal":{"familyName":"Gothic A1","familyGuid":"Google|Gothic A1","fontWeight":500,"fontStyle":"normal","unitsPerEm":1024,"ascent":817,"variantGuid":"Google|Gothic A1|500|normal","variantName":"Medium","cssFamilyName":"Gothic A1","api":"Google"},"Google|Gothic A1|600|normal":{"familyName":"Gothic A1","familyGuid":"Google|Gothic A1","fontWeight":600,"fontStyle":"normal","unitsPerEm":1024,"ascent":817,"variantGuid":"Google|Gothic A1|600|normal","variantName":"Semi-Bold","cssFamilyName":"Gothic A1","api":"Google"},"Google|Gothic A1|700|normal":{"familyName":"Gothic A1","familyGuid":"Google|Gothic A1","fontWeight":700,"fontStyle":"normal","unitsPerEm":1024,"ascent":817,"variantGuid":"Google|Gothic A1|700|normal","variantName":"Bold","cssFamilyName":"Gothic A1","api":"Google"},"Google|Roboto|400|normal":{"familyName":"Roboto","familyGuid":"Google|Roboto","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1536,"variantGuid":"Google|Roboto|400|normal","variantName":"Normal","cssFamilyName":"Roboto","api":"Google"},"Uploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight","familyGuid":"Uploaded|5e674382-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"Uploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light","cssFamilyName":"GTWalsheimProLight-Gt--9tsaun87","cssFileURL":"fonts\/cc539d3c-acc7-45f3-b48f-00cb11bc4a0e\/gt-walsheim-light.css","api":"Uploaded","woffFileURL":null},"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBold","familyGuid":"Uploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-bold","cssFamilyName":"GTWalsheimProBold-Gt-w-c8I368Pk","cssFileURL":"fonts\/85fe5c24-3ccc-4143-b691-63631bd27d41\/gt-walsheim-bold.css","api":"Uploaded","woffFileURL":null},"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProMedium","familyGuid":"Uploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"Uploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-medium","cssFamilyName":"GTWalsheimProMedium-Gt-yOW6hdWN","cssFileURL":"fonts\/ece39dba-56a9-424c-9e5f-b1084296b4a8\/gt-walsheim-medium.css","api":"Uploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
+            commerceSettings: {
+            panelWidth      : null,
+            panelHeight     : null,
+                productUrl: '',
+                shoppingCartUrl: '',
+            },
+                themeObj: {
+                arrowsEnabled    : true,
+                swipeEnabled     : true,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#000000',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#FFFFFF',
+                backgroundImage  :
+                        null
+
+                },
+            googleFontUrl: '',
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Gemma":false,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"AI Templates":false,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"Editor Free For Import":true,"Home Screen":true,"Seismic Integration":false,"Gemma in Admin":false,"New Selection Behavior":false,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":true,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":false,"Use Modern IpadOS Scrolling":true},
+            analyticsTrackers: {
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: true, accountId: '486-VOS-157' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
+            },
+
+        
+            useOptimizedJs: true,
+        };
+    </script>
+
+    <!--
+      DISPLAY SETTINGS
+    -->
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <meta name="monitor-signature" content="monitor:player:html5"/>
+
+    <title>MW - Reporting (Funnel Stages)</title>
+
+
+
+        <meta name="googlebot" content="indexifembedded"/>
+
+    <meta property="og:title" content="MW - Reporting (Funnel Stages)"/>
+        <meta property="og:image" content="media/1df3e0a873df22e10241aa24c7f3c405/page-thumbnail.jpg"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="MW - Reporting (Funnel Stages)">
+    <meta name="twitter:description" content="">
+        <meta name="twitter:image" content="media/1df3e0a873df22e10241aa24c7f3c405/page-thumbnail.jpg">
+
+    <script language="Javascript" id="docversion-request-script">
+        window.docVersionRequest = window.jQuery.ajax({
+            url           : "media/experience-version-64adb164725fa.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_meltwater_document_versions_experience_version_64adb164725fa",
+            success       : window.jQuery.noop 
+        });
+    </script>
+
+    <!--
+      FONTS
+    -->
+
+
+    
+    <!-- BEGIN MARKETO INTEGRATION HTML -->
+    <script>
+        (function() {
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = true;
+            s.src = '//munchkin.marketo.net/munchkin.js';
+            //Makerto init was moved to MarketoAnalyticsTracker.js
+            document.getElementsByTagName('head')[0].appendChild(s);
+        })();
+    
+    </script>
+    <!-- END MARKETO INTEGRATION HTML -->
+
+
+
+    <script type="text/javascript">
+        window.cerosPlayerLoadStart = new Date();
+    </script>
+
+    <!--
+        Although the player itself no longer uses requirejs, users can still use requirejs with
+        the SDK. Therefore, we need to continue including it here... for now...
+    -->
+    <script
+        type="text/javascript"
+        crossorigin="anonymous"
+        src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js">
+    </script>
+
+    <script
+            type="text/javascript"
+            async
+            crossorigin="anonymous"
+            charset="UTF-8"
+            src="assets/player/applications/html5-player/bootstrap-optimized.7820c7f582d8f3d043d110e7e6b343b6.js">
+    </script>
+
+    <link rel="stylesheet" type="text/css"
+          href="assets/player/applications/html5-player/css/html5-player.b2cf82e15ff2e0530dacd6de249f51f8.css"/>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+        }
+
+        body:-ms-fullscreen::-ms-backdrop {
+            background-color: #FFFFFF;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <noscript>
+        
+            <div class="page"><p class="text-component">ANNUAL
+REPORT</p>
+<p class="text-component">Sed ut perspiciatis unde omnis iste natus error sit.</p>
+<img src="media/99fedb96713c9760fbc9c352f4c8acc3/vector-smart-object-full.png" alt=""  class="image-component"/>
+<img src="media/968e3d19e170421f500fed9787aa6286/vector-smart-object-1-full.png" alt=""  class="image-component"/>
+<p class="text-component">240,000</p>
+<p class="text-component">Neque porro quisquam est</p>
+<p class="text-component">503,999</p>
+<p class="text-component">Ut enim ad minima veniam, quis nostrum</p>
+<p class="text-component">243,876</p>
+<p class="text-component">At vero eos et accusamus et iusto</p>
+<p class="text-component">Quis Autem</p>
+<img src="media/eea0e796ae1a03bd2673dffd427fbb34/icon-01-hover-full.png" alt=""  class="image-component"/>
+<img src="media/2f5a592a1afa0aacf0fbd00feafd69f5/icon-01-full.png" alt=""  class="image-component"/>
+<p class="text-component">Ullam Corporis</p>
+<img src="media/3a6c1855fc0a4c90f6f139791246a1c8/vector-smart-object-1-hover-full.png" alt=""  class="image-component"/>
+<img src="media/23b0fdb54168cd50fec5a2f4468c87dd/vector-smart-object-1-full.png" alt=""  class="image-component"/>
+<p class="text-component">Minima Velit</p>
+<img src="media/ee8def6bd6c3e50cf6f38dfb994a9b52/vector-smart-object-hover-full.png" alt=""  class="image-component"/>
+<img src="media/a6064105979d109434429b8d46b76e2a/vector-smart-object-full.png" alt=""  class="image-component"/>
+<img src="media/babda2dad985b2580b522952e550ffce/bluewave-02-full.png" alt=""  class="image-component"/>
+<img src="media/a788bd11621ac614d52af9b0a9c28d90/bluewave-01-full.png" alt=""  class="image-component"/>
+<p class="text-component">Align Metrics to Funnel Stages and Content Types</p>
+<p class="text-component">• Unboxing videos
+• Audience growth challenges
+• Blogs
+• Branded hashtags</p>
+<p class="text-component">Hong Kong</p>
+<p class="text-component">Paris</p>
+<p class="text-component">New York</p>
+<p class="text-component">London</p>
+<p class="text-component">120%
+100%
+80%
+60%
+40%
+20%
+0%</p>
+<p class="text-component">Top of the funnel metrics</p>
+<p class="text-component">Middle of the funnel metrics</p>
+<p class="text-component">Bottom of the funnel metrics</p>
+<p class="text-component">2018</p>
+<p class="text-component">3m - 7m</p>
+<p class="text-component">2m - 4m</p>
+<p class="text-component">1m - 3m</p>
+<p class="text-component">9m - 10m</p>
+<p class="text-component">4m - 5m</p>
+<p class="text-component">7m - 8m</p>
+<p class="text-component">3m - 7m</p>
+<p class="text-component">1m - 9m</p>
+<p class="text-component">5m - 8m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">8m - 9m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">3m - 6m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">7m - 9m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">5m - 8m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">2m - 6m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">6m - 9m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">5m - 8m</p>
+<p class="text-component">Dolor Sit</p>
+<p class="text-component">Quis autem vel eum.</p>
+<p class="text-component">Vol. 11</p>
+<img src="media/44a7463adc2e089a3721ab6a9b2f8ca3/map-full.png" alt=""  class="image-component"/>
+<p class="text-component">LOREM
+IPSUM</p>
+<p class="text-component">Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.</p>
+<p class="text-component">2017</p>
+<p class="text-component">2015</p>
+<p class="text-component">2016</p>
+<p class="text-component">2018</p>
+<p class="text-component">25%</p>
+<img src="media/953aa86987e9b45c4a36c8e64ab9857a/peach-graph-full.png" alt=""  class="image-component"/>
+<p class="text-component">13%</p>
+<img src="media/27f39e33334f03ab8043ee88829c5d6a/yellow-graph-full.png" alt=""  class="image-component"/>
+<p class="text-component">22%</p>
+<img src="media/c3ae83394f11ef44428a3959a094458e/magenta-graph-full.png" alt=""  class="image-component"/>
+<p class="text-component">40%</p>
+<img src="media/41b2a2966e139cdcc16004aef623a4fc/blue-graph-full.png" alt=""  class="image-component"/>
+<p class="text-component">Neque porro quisquam est</p>
+<p class="text-component">“Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed dolore magna aliqua.”</p>
+<img src="media/18bf621c2b9b1487d2b8aa4f52f5c634/vector-smart-object-copy-2-full.png" alt=""  class="image-component"/>
+<img src="media/c1513d9415e27268ba85fd8ea052e484/vector-smart-object-copy-3-full.png" alt=""  class="image-component"/>
+<p class="text-component">Hong Kong</p>
+<p class="text-component">Paris</p>
+<p class="text-component">New York</p>
+<p class="text-component">London</p>
+<img src="media/323d9bc237735c5fd4561e248b176e56/yellow-line-full.png" alt=""  class="image-component"/>
+<img src="media/7528e04719e57e78222740a7ebc598e1/blue-line-full.png" alt=""  class="image-component"/>
+<img src="media/6ec6c00c9e9dc34a3b6a5df34f73e7df/magenta-line-full.png" alt=""  class="image-component"/>
+<img src="media/1cbe1a709e44571ea39c4e7e068c9fc5/orange-line-full.png" alt=""  class="image-component"/>
+<p class="text-component">CLICK TO SEE MORE</p>
+<p class="text-component">Q2  18</p>
+<p class="text-component">Q1 '18</p>
+<p class="text-component">Q4 '17</p>
+<p class="text-component">Q3 '17</p>
+<p class="text-component">Q2 '17</p>
+<p class="text-component">Q1 '17</p>
+<p class="text-component">3
+2.5
+2
+1.5
+1
+.5
+0</p>
+<p class="text-component">Quis autem vel eum.</p>
+<p class="text-component">2015 - 2018</p>
+<p class="text-component">99.91%</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">1322</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">113.11</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">841%</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">440+</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">141.15</p>
+<p class="text-component">Nemo enim ipsam voluptatem
+quia voluptus aut odi.</p>
+<p class="text-component">Sed ut perspiciatis unde omnis iste natus error sit.</p>
+<p class="text-component">THANKS!</p>
+<p class="text-component">DOWNLOAD THE FULL REPORT</p>
+<img src="media/babda2dad985b2580b522952e550ffce/bluewave-02-full.png" alt=""  class="image-component"/>
+<img src="media/a788bd11621ac614d52af9b0a9c28d90/bluewave-01-full.png" alt=""  class="image-component"/>
+<p class="text-component">Top of the Funnel Content Types:</p>
+<p class="text-component">• Follower growth
+• Number of pieces of user-generated content
+• Reach</p>
+<p class="text-component">Top of the Funnel Content Creator Metrics:</p>
+<p class="text-component">• Contests
+• Giveaways
+• How-To’s
+• Informational content</p>
+<p class="text-component">Middle of the Funnel Content Types:</p>
+<p class="text-component">• Engagement rate
+• Follower growth
+• Number of likes and comments</p>
+<p class="text-component">Middle of the Funnel Content Creator Metrics:</p>
+<p class="text-component">• Product reviews
+• Demonstrations
+• Testimonials
+• Promotions
+• Special offers</p>
+<p class="text-component">Bottom of the Funnel Content Types:</p>
+<p class="text-component">• Link clicks
+• Conversions
+• Subscriptions
+• Marketing-qualified leads
+• Sales-qualified leads</p>
+<p class="text-component">Bottom of the Funnel Content Creator Metrics:</p>
+<p class="text-component">• Sales
+• Redemptions</p>
+<p class="text-component">• Livestreams
+• FAQs</p>
+<img src="media/8447046d80d17a57d524592743f1a5de/processed-svg-close.svg" alt=""  class="image-component"/>
+<img src="media/f5588618bac94ebe58d7041dd2bdfc24/processed-svg-close-02.svg" alt=""  class="image-component"/>
+<img src="media/4a23f9312437de356b98c73dc0ffb6a4/processed-svg-close-03.svg" alt=""  class="image-component"/>
+<img src="media/e4ff7e1a420b2c81ed8559dfef451de7/processed-svg-funnel-bar.svg" alt=""  class="image-component"/>
+<img src="media/3ca75757551ff47f1914fa4501fb5dc9/processed-svg-funnel-bar-02.svg" alt=""  class="image-component"/>
+<img src="media/102d6275b09cbfa5de6b11c8bb8a714a/processed-svg-funnel-bar-03.svg" alt=""  class="image-component"/>
+<p class="text-component">Typical bottom funnel goals relate to conversions and action</p>
+<p class="text-component">Typical middle funnel goals relate to top-of-mind awareness
+</p>
+<p class="text-component">Typical top funnel goals relate to brand awareness
+</p>
+<p class="text-component">Close</p>
+<p class="text-component">Close</p>
+<p class="text-component">Close</p>
+<img src="media/6d94482ac2fc6bf945ad095ef5baa518/processed-svg-funnel-icon-01.svg" alt=""  class="image-component"/>
+<img src="media/747e9e4765c2c364d45f77f73731ac64/processed-svg-funnel-icon-02.svg" alt=""  class="image-component"/>
+<img src="media/8cf0edab5e09fa651214f5922246b5fc/processed-svg-funnel-icon-03.svg" alt=""  class="image-component"/></div>
+    </noscript>
+
+
+<div id="main"></div>
+<div id="backgroundContainer"></div>
+
+
+    <!-- BEGIN CUSTOM HTML -->
+    
+    <!-- END CUSTOM HTML -->
+
+
+
+    <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
+</body>
+</html>
