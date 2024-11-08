@@ -1,9 +1,263 @@
-section a {
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+    margin: 0;
+}
+
+body {
+    /* 3. Add accessible line-height */
+    line-height: 1.5;
+    /* 4. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 5. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
     display: block;
+    max-width: 100%;
+}
+
+/* 6. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 7. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 8. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+/*
+    9. Create a root stacking context
+  */
+#root,
+#__next {
+    isolation: isolate;
+}
+
+
+
+:root {
+    --mw-blue: rgb(40, 187, 187);
+}
+
+@font-face {
+    font-family: 'GT Walsheim Pro';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+
+    unicode-range: U+fa10, U+fa12-fa6d, U+fb00-fb04, U+fe10-fe19, U+fe30-fe42, U+fe44-fe52, U+fe54-fe66, U+fe68-fe6b, U+ff02, U+ff04, U+ff07, U+ff51, U+ff5b, U+ff5d, U+ff5f-ff60, U+ff66, U+ff69, U+ff87, U+ffa1-ffbe, U+ffc2-ffc7, U+ffca-ffcf, U+ffd2-ffd6;
+    src: local('GT Walsheim Pro'), url('experience-meltwater-talent-asset-center/talent-asset-center/fonts/4ae1f40fb9126c1bb28ae96211f5f956/gt-walsheim-mediumAdlamUnjoinedlatin.woff2') format('woff2'), url('experience-meltwater-talent-asset-center/talent-asset-center/fonts/4ae1f40fb9126c1bb28ae96211f5f956/gt-walsheim-mediumAdlamUnjoinedlatin.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'GT Walsheim Pro';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+
+    unicode-range: U+fa10, U+fa12-fa6d, U+fb00-fb04, U+fe10-fe19, U+fe30-fe42, U+fe44-fe52, U+fe54-fe66, U+fe68-fe6b, U+ff02, U+ff04, U+ff07, U+ff51, U+ff5b, U+ff5d, U+ff5f-ff60, U+ff66, U+ff69, U+ff87, U+ffa1-ffbe, U+ffc2-ffc7, U+ffca-ffcf, U+ffd2-ffd6;
+    src: local('GT Walsheim Pro'), url('experience-meltwater-talent-asset-center/talent-asset-center/fonts/4ae1f40fb9126c1bb28ae96211f5f956/gt-walsheim-lightAdlamUnjoinedlatin.woff2') format('woff2'), url('experience-meltwater-talent-asset-center/talent-asset-center/fonts/4ae1f40fb9126c1bb28ae96211f5f956/gt-walsheim-lightAdlamUnjoinedlatin.woff2') format('woff2');
+}
+
+a,
+a:hover,
+a:active,
+a:visited,
+a:focus {
+    text-decoration: none;
+    color: var(--mw-blue);
+    z-index: 10;
+}
+
+a:hover {
+    text-decoration: underline;
+
+}
+
+h1,
+p ul,
+li,
+a {
+    z-index: 10;
+}
+
+body {
+    font-family: 'GTWalsheimProMedium';
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'GTWalsheimProMedium';
+    font-size: 5rem;
+    color: rgb(40, 187, 187);
+    margin: 2rem 0;
+}
+
+section {
+    background-color: #f7f7f7;
+    border: 0 solid #e5e7eb;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 0 40px rgba(0, 0, 0, .2);
+    width: 80%;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+section>* {
+    flex-basis: 50%;
+}
+
+.list-section {
+    z-index: 10;
+}
+
+
+.last-section {
+    flex-basis: 100%;
+}
+
+section ul.last-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    list-style: none;
+}
+
+section ul.last-list li {
+    flex-basis: 50%;
+}
+
+section ul,
+a {
+    display: inline-block;
+}
+
+section ul,
+section ul li {
+    width: 100%;
+}
+
+section ul {
+    list-style-type: none;
+    padding-inline-start: 0;
+}
+
+section a {
+    font-weight: 300;
     margin-bottom: 1rem;
 }
 
 .multi-link-experience {
-    font-weight: 600;
+    font-family: 'GTWalsheimProMedium';
+    font-size: 1.25rem;
+    font-weight: 500;
     text-decoration: underline;
+    margin-bottom: .5rem;
+}
+
+.circle {
+    content: '';
+    position: absolute;
+    top: 45%;
+    right: 5%;
+    width: 109px;
+    height: 109px;
+    background: #ff6221;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.pill_1 {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 90px;
+    background: rgb(182, 39, 161);
+    border-radius: 92px;
+    bottom: 60px;
+    left: -80px;
+    z-index: 0;
+}
+
+.pill_2 {
+    content: '';
+    position: absolute;
+    width: 500px;
+    height: 95px;
+    background: #ffcc01;
+    border-radius: 92px;
+    top: 160px;
+    left: 37%;
+    z-index: -1;
+}
+
+@media (max-width: 940px) {
+
+    .page {
+        padding: 0 2rem;
+    }
+
+    section,
+    .page,
+    section ul,
+    section ul.last-list {
+        display: block;
+        text-align: left;
+    }
+
+    section ul.last-list li {
+        flex-basis: 100%;
+    }
+
+    .pill_1 {
+        z-index: -1;
+    }
 }
