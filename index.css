@@ -2,3 +2,8 @@ section a {
     display: block;
     margin-bottom: 1rem;
 }
+
+.multi-link-experience {
+    font-weight: 600;
+    text-decoration: underline;
+}

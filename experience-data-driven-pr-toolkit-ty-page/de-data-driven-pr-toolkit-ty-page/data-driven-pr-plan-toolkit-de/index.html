@@ -1,0 +1,261 @@
+
+<!doctype html>
+<html lang="de" class="view html5-player">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+
+    <!-- BEGIN CUSTOM HEAD HTML -->
+    <!-- END CUSTOM HEAD HTML -->
+
+        <base id="cerosBase">
+
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
+
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
+
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
+
+
+        <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script type="text/javascript" src="assets/webfont-1.6.3.js"></script>
+
+    <script type="text/javascript">
+        window.cerosContext = {
+        viewAssetsDomain    : '',
+            publicAssetsBaseUrl: 'assets/',
+            isEmbedded: top != window,
+            isVanityDomain: location.hostname !== 'view.ceros.com',
+            previewMode: false,
+            logging: {
+            emitDevWarnings : false,
+                modes: {
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
+                }
+            },
+            usePageSlugsInNavigation: false,
+            usePreviewBanner: false,
+            useDocumentLoadingSpinner: true,
+            analyticsApplicationKey: 'player',
+            analyticsMaxDwellTime: 1800,
+            analyticsUrl: '',
+            apiVersion: 'v1',
+            revalidateWithCore: false,
+
+            ajaxCaching: true,
+        mediaDomainMap: null,
+            rollbarPlayerAccessKey: '5a0bfa1f72824a2eaef56e175f59ba24',
+            deploymentName: 'prod',
+            appVersion: 'release.8.14.25.f9505ad8accfbcf54dea59d93ec7b730f1324fea',
+            rollbarMaxItems: 5,
+        isExported: true,
+            isStudio: false,
+
+            openGraphUrl: '',
+            accountSlug: 'meltwater',
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
+            appSlug: 'pr-toolkit-ty-page',
+            issueAliasSlug: 'data-driven-pr-plan-toolkit-de',
+            issue: {"id":1003422,"projectId":142525,"slug":"experience-66c2fc8eac3b5","name":"DACH Data-Driven PR Toolkit TY Page","status":"published","creationDate":"2024-08-19T08:04:30.000Z","lastModifiedDate":"2024-08-23T09:06:49.000Z","deletionDate":null,"firstPublishedDate":"2024-08-19T11:18:38.000Z","wipExperienceVersionId":4242277,"publishedExperienceVersionId":4255096,"createdByMemberId":28694,"primaryIssueAliasId":1411343,"firstPageThumbnailUrl":"\/\/media-s3-us-east-1.ceros.com\/meltwater\/studio-thumbnails\/page-66c2fc8df3561.jpg","importLinkShared":0,"lastPublishedDate":"2024-08-23T09:07:26.000Z","lastModifiedByMemberId":31727,"lastPublishedByMemberId":31727,"passwordProtected":0,"isSSOProtected":0,"auth0UserId":null,"isTemplate":0,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"de","lastUnpublishedDate":null,"lastUnpublishedByMemberId":null,"resourceId":"66c2fc8e-c0c6758a47589","title":"DACH Data-Driven PR Toolkit TY Page"},
+            docVersion: {"id":4255096,"experienceId":1003422,"slug":"experience-version-66c8514e525f7","loadLowRes":1,"seoNoIndex":1,"googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media-s3-us-east-1.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-66c8514e525f7.js","themingBackgroundImageUri":null,"seoTitleKeywords":"","seoMetaKeywords":"","seoMetaDescription":"","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/meltwater\/pages\/page-66c8514e5260c","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media-s3-us-east-1.ceros.com\/meltwater\/page-thumbnails\/2024\/08\/23\/1b91bb37a0a61aed2571fb9dd3203b83\/page-thumbnail.jpg?imageOpt=1&crop=870,326,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2024-08-23T09:07:26.000Z","modificationDate":"2024-08-23T09:07:26.000Z","publishedDate":"2024-08-23T09:07:26.000Z","committedByMemberId":31727,"unsupportedBrowserRedirectUrl":"","ogTitle":"","ogDescription":"","ogImageUrl":null,"twitterTitle":"","twitterDescription":"","twitterImageUrl":null,"twitterHandle":"","lazyLoading":0,"tarExportUrl":null,"pageNamesInTitle":0,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":1,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"lineHeightCompatibility":"no_baseline_offset","playerServerSideRendering":"no_player_server_side_rendering","layoutSettings":{"layoutPrimarySetting":"device-type","maxTabletWidthBreakpoint":1280,"maxMobileWidthBreakpoint":800,"deviceTypeMissingVariantFallback":"mobile"},"carousel":{"enabled":0,"autoTransition":0,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":1,"swipeEnabled":0,"menuEnabled":0,"backgroundColor":"#FFFFFF","menuFgColor":"#FFFFFF","menuBgColor":"#000000","backgroundImage":null}},
+            fontManifest: {"Google|Roboto|400|normal":{"familyName":"Roboto","familyGuid":"Google|Roboto","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1536,"variantGuid":"Google|Roboto|400|normal","variantName":"Normal","cssFamilyName":"Roboto","api":"Google"},"FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBlack","familyGuid":"FontPlusUploaded|5cff9ad4-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-black","cssFamilyName":"GTWalsheimProBlack-Gt--QUAQjx2B","cssFileURL":"fonts\/c584bab0f30490bfe1dfc213b86ba9d2\/GTWalsheimProBlack-Gt--QUAQjx2B.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight","familyGuid":"FontPlusUploaded|5e674382-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light","cssFamilyName":"GTWalsheimProLight-Gt--9tsaun87","cssFileURL":"fonts\/1a48da7b81fd2b162abf1135bb287ee9\/GTWalsheimProLight-Gt--9tsaun87.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBold","familyGuid":"FontPlusUploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-bold","cssFamilyName":"GTWalsheimProBold-Gt-w-c8I368Pk","cssFileURL":"fonts\/1419341033b30946a6acb6f0f5aa4d40\/GTWalsheimProBold-Gt-w-c8I368Pk.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProMedium","familyGuid":"FontPlusUploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-medium","cssFamilyName":"GTWalsheimProMedium-Gt-yOW6hdWN","cssFileURL":"fonts\/f7b7b112179e0dfa7611c797463da8ce\/GTWalsheimProMedium-Gt-yOW6hdWN.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProRegular","familyGuid":"FontPlusUploaded|61174bf9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":740,"variantGuid":"FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-regular","cssFamilyName":"GTWalsheimProRegular-G-u8gq0Pli","cssFileURL":"fonts\/4ae1f40fb9126c1bb28ae96211f5f956\/GTWalsheimProRegular-G-u8gq0Pli.css","api":"FontPlusUploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
+            commerceSettings: {
+            panelWidth      : null,
+            panelHeight     : null,
+                productUrl: '',
+                shoppingCartUrl: '',
+            },
+                themeObj: {
+                arrowsEnabled    : true,
+                swipeEnabled     : false,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#000000',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#FFFFFF',
+                backgroundImage  :
+                        null
+
+                },
+            googleFontUrl: '',
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Gemma":false,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"AI Templates":false,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"Editor Free For Import":true,"Home Screen":true,"Seismic Integration":false,"Gemma in Admin":false,"New Selection Behavior":false,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":true,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":false,"Use Modern IpadOS Scrolling":true},
+            analyticsTrackers: {
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: true, accountId: '486-VOS-157' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
+            },
+
+        
+            useOptimizedJs: true,
+        };
+    </script>
+
+    <!--
+      DISPLAY SETTINGS
+    -->
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+
+    <meta name="monitor-signature" content="monitor:player:html5"/>
+
+    <title>DACH Data-Driven PR Toolkit TY Page</title>
+
+
+
+        <meta name="robots" content="noindex, nofollow"/>
+
+    <meta property="og:title" content="DACH Data-Driven PR Toolkit TY Page"/>
+        <meta property="og:image" content="media/1b91bb37a0a61aed2571fb9dd3203b83/page-thumbnail.jpg"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="DACH Data-Driven PR Toolkit TY Page">
+    <meta name="twitter:description" content="">
+        <meta name="twitter:image" content="media/1b91bb37a0a61aed2571fb9dd3203b83/page-thumbnail.jpg">
+
+    <script language="Javascript" id="docversion-request-script">
+        window.docVersionRequest = window.jQuery.ajax({
+            url           : "media/experience-version-66c8514e525f7.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_meltwater_document_versions_experience_version_66c8514e525f7",
+            success       : window.jQuery.noop 
+        });
+    </script>
+
+    <!--
+      FONTS
+    -->
+
+
+    
+    <!-- BEGIN MARKETO INTEGRATION HTML -->
+    <script>
+        (function() {
+            var s = document.createElement('script');
+            s.type = 'text/javascript';
+            s.async = true;
+            s.src = '//munchkin.marketo.net/munchkin.js';
+            //Makerto init was moved to MarketoAnalyticsTracker.js
+            document.getElementsByTagName('head')[0].appendChild(s);
+        })();
+    
+    </script>
+    <!-- END MARKETO INTEGRATION HTML -->
+
+
+
+    <script type="text/javascript">
+        window.cerosPlayerLoadStart = new Date();
+    </script>
+
+    <!--
+        Although the player itself no longer uses requirejs, users can still use requirejs with
+        the SDK. Therefore, we need to continue including it here... for now...
+    -->
+    <script
+        type="text/javascript"
+        crossorigin="anonymous"
+        src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js">
+    </script>
+
+    <script
+            type="text/javascript"
+            async
+            crossorigin="anonymous"
+            charset="UTF-8"
+            src="assets/player/applications/html5-player/bootstrap-optimized.7820c7f582d8f3d043d110e7e6b343b6.js">
+    </script>
+
+    <link rel="stylesheet" type="text/css"
+          href="assets/player/applications/html5-player/css/html5-player.b2cf82e15ff2e0530dacd6de249f51f8.css"/>
+
+    <style>
+        body {
+            background-color: #FFFFFF;
+        }
+
+        body:-ms-fullscreen::-ms-backdrop {
+            background-color: #FFFFFF;
+        }
+    </style>
+
+</head>
+<body>
+
+
+
+
+    <noscript>
+        
+    </noscript>
+
+
+<div id="main"></div>
+<div id="backgroundContainer"></div>
+
+
+    <!-- BEGIN CUSTOM HTML -->
+    <script>
+(function() {
+'use strict';
+
+require.config({
+    paths: {
+        CerosSDK: "//sdk.ceros.com/standalone-player-sdk-v5.min"
+    }
+});
+
+require(['CerosSDK'], function(CerosSDK) {
+  CerosSDK.findExperience()
+  .fail(function(error) {
+    console.error(error);
+  })
+  .done(function(experience) {
+    /// Your Code Here
+    var componentClickedCallback = function(component){
+      const eligible = ['658f1da01798a', '658f1b191797d', '658f1b201797e', '658f1b221797f', '658f1b2a17982', '658f1b2a17981', '658f1b2a17980', '654965487aab5', '657cc909f6ee3', '657cc9cff6ee8', '657cca51f6eec', '657cca7bf6ef0', '657ccae3f6ef4'];
+      if(eligible.includes(component.id))
+      {
+        console.log('showing form');
+        window.top.postMessage('show-form', 'https://www.meltwater.com');
+      }
+      //console.log('componentClickedCallback: ', component);
+    }
+    experience.on(CerosSDK.EVENTS.CLICKED, componentClickedCallback);
+  });
+});
+
+})();
+</script>
+    <!-- END CUSTOM HTML -->
+
+
+
+    <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
+</body>
+</html>
