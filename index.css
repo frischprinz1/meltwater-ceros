@@ -153,6 +153,16 @@ section>* {
     flex-basis: 50%;
 }
 
+.list-section-full {
+    flex-basis: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+}
+.list-section-full > * {
+    flex-basis: 50%;
+}
+
 .list-section {
     z-index: 10;
 }
@@ -240,6 +250,10 @@ section a {
 }
 
 @media (max-width: 940px) {
+
+    .list-section-full > * {
+        flex-basis: 100%;
+    }
 
     .page {
         padding: 0 2rem;
