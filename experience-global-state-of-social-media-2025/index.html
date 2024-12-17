@@ -1,49 +1,49 @@
+
 <!doctype html>
 <html lang="en" class="view html5-player">
-
 <head>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
 
     <!-- BEGIN CUSTOM HEAD HTML -->
     <!-- END CUSTOM HEAD HTML -->
 
-    <base id="cerosBase">
+        <base id="cerosBase">
 
-    <script type="text/javascript">
-        (function () {
-            var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
-            locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g, '');
+        <script type="text/javascript">
+            (function () {
+                var locationWithNoQuery = document.location.href.split('?')[0].split('#')[0];
+                locationWithNoQuery = locationWithNoQuery.replace(/[><\(\)'"]/g,'');
 
-            if (document.location.pathname.match(/\.html$/)) {
-                window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
-            } else {
-                window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
-            }
+                if (document.location.pathname.match(/\.html$/)) {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/[^\/]*\.html$/, '');
+                } else {
+                    window.cerosBaseUrl = locationWithNoQuery.replace(/(\/p|\/page)\/[a-z0-9-]*\/?$/, '/');
+                }
 
-            document.getElementById('cerosBase').href = window.cerosBaseUrl;
-        })();
-    </script>
+                document.getElementById('cerosBase').href = window.cerosBaseUrl;
+            })();
+        </script>
 
 
-    <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script type="text/javascript" src="assets/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
 
     <script type="text/javascript" src="assets/webfont-1.6.3.js"></script>
 
     <script type="text/javascript">
         window.cerosContext = {
-            viewAssetsDomain: '',
+        viewAssetsDomain    : '',
             publicAssetsBaseUrl: 'assets/',
             faviconUrl: '',
             isEmbedded: top != window,
             isVanityDomain: location.hostname !== 'view.ceros.com',
             previewMode: false,
             logging: {
-                emitDevWarnings: false,
+            emitDevWarnings : false,
                 modes: {
-                    'debug': false,
-                    'info': false,
-                    'warn': true,
-                    'error': true
+                        'debug': false,
+                        'info': false,
+                        'warn': true,
+                        'error': true
                 }
             },
             usePageSlugsInNavigation: false,
@@ -56,57 +56,57 @@
             revalidateWithCore: false,
 
             ajaxCaching: true,
-            mediaDomainMap: null,
+        mediaDomainMap: null,
             rollbarPlayerAccessKey: '5a0bfa1f72824a2eaef56e175f59ba24',
             deploymentName: 'prod',
-            appVersion: 'hotfix.8.14.33.7c4ac68bc0bfe5ab0c7a29b3c920312665558a73',
+            appVersion: 'release.8.14.34.3bf64998261969a11ec0c7f24a2146a142f40866',
             rollbarMaxItems: 5,
-            isExported: true,
+        isExported: true,
             isStudio: false,
 
             openGraphUrl: '',
             accountSlug: 'meltwater',
-            gracePeriodExpired: 9007199254740991 < Date.now() / 1000,
+        gracePeriodExpired  : 9007199254740991 < Date.now() / 1000,
             appSlug: 'state-of-social-media',
             issueAliasSlug: 'global-state-of-social-media-2025',
-            issue: { "id": "1041327", "slug": "experience-673e61659d8e5", "name": "Global State of Social Media 2025", "status": "published", "creationDate": "2024-11-20T22:23:33.000Z", "lastModifiedDate": "2024-12-09T23:13:30.000Z", "deletionDate": null, "firstPublishedDate": "2024-12-09T23:00:07.000Z", "createdByMemberId": "46629", "firstPageThumbnailUrl": "\/\/media.ceros.com\/meltwater\/studio-thumbnails\/page-673e6164b5492.jpg", "importLinkShared": false, "lastPublishedDate": "2024-12-09T23:13:34.000Z", "lastModifiedByMemberId": "46629", "lastPublishedByMemberId": "46629", "passwordProtected": false, "isSSOProtected": false, "auth0UserId": null, "isTemplate": false, "templateSubtitle": null, "templateThumbnailUrl": null, "htmlLanguage": "en", "lastUnpublishedDate": null, "resourceId": "673e6165-cf2750ef7deef", "projectId": 124994, "wipExperienceVersionId": 4460003, "publishedExperienceVersionId": 4498400, "primaryIssueAliasId": 1477812, "lastUnpublishedByMemberId": null, "title": "Global State of Social Media 2025" },
-            docVersion: { "id": "4498400", "slug": "experience-version-6757799dec1c9", "loadLowRes": true, "seoMode": "experience_and_embed", "googleAnalyticsId": null, "committedJsonUrl": "http:\/\/media.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-6757799dec1c9.js", "themingBackgroundImageUri": null, "seoTitleKeywords": "", "seoMetaKeywords": null, "seoMetaDescription": "", "canonicalUrlOverride": "", "editorPagesManifest": [{ "uri": "\/v1\/account\/meltwater\/pages\/page-6757799dec1da", "initiallyDisabled": false, "overrides": { "mobile": { "initiallyDisabled": false } }, "thumbnail": "https:\/\/media.ceros.com\/meltwater\/page-thumbnails\/2024\/12\/09\/af577366b9e25e70753010302751fd15\/page-thumbnail.jpg?imageOpt=1&crop=870,326,x0,y0" }], "cdeExportUrl": null, "exportAppVersion": null, "creationDate": "2024-12-09T23:13:34.000Z", "modificationDate": "2024-12-09T23:13:34.000Z", "publishedDate": "2024-12-09T23:13:33.000Z", "unsupportedBrowserRedirectUrl": "", "ogTitle": "Global State of Social Media 2025", "ogDescription": "", "ogImageUrl": "https:\/\/media.ceros.com\/meltwater\/images\/2024\/12\/09\/da74e165f41280a6a0812eb3f30df31d\/global-fb-li-tw-social-a-1920x1080-1.png", "twitterTitle": "Global State of Social Media 2025", "twitterDescription": "", "twitterImageUrl": "https:\/\/media.ceros.com\/meltwater\/images\/2024\/12\/09\/da74e165f41280a6a0812eb3f30df31d\/global-fb-li-tw-social-a-1920x1080-1.png", "twitterHandle": "", "lazyLoading": false, "tarExportUrl": null, "pageNamesInTitle": true, "mainContentLinkText": null, "textMode": "paragraph", "zoomControlsEnabled": true, "requireUserConsentForAnalytics": 0, "integrateWithCmp": 0, "lineHeightCompatibility": "no_baseline_offset", "playerServerSideRendering": "use_player_server_side_rendering", "experienceId": 1041327, "committedByMemberId": 46629, "layoutSettings": { "layoutPrimarySetting": "device-type", "maxTabletWidthBreakpoint": 1280, "maxMobileWidthBreakpoint": 800, "deviceTypeMissingVariantFallback": "mobile" }, "carousel": { "enabled": false, "autoTransition": false, "autoTransitionDelay": "5" }, "theming": { "arrowsEnabled": true, "swipeEnabled": false, "menuEnabled": false, "backgroundColor": "#FFFFFF", "menuFgColor": "#FFFFFF", "menuBgColor": "#000000", "backgroundImage": null } },
-            fontManifest: { "Google|Roboto|400|normal": { "familyName": "Roboto", "familyGuid": "Google|Roboto", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 2048, "ascent": 1536, "variantGuid": "Google|Roboto|400|normal", "variantName": "Normal", "cssFamilyName": "Roboto", "api": "Google" }, "FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915": { "familyName": "GTWalsheimProBlack", "familyGuid": "FontPlusUploaded|5cff9ad4-25f8-11ec-89a1-0ea95f2d8915", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 1000, "ascent": 750, "variantGuid": "FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915", "variantName": "Gt-walsheim-black", "cssFamilyName": "GTWalsheimProBlack-Gt--QUAQjx2B", "cssFileURL": "fonts\/c584bab0f30490bfe1dfc213b86ba9d2\/GTWalsheimProBlack-Gt--QUAQjx2B.css", "api": "FontPlusUploaded", "woffFileURL": null }, "FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915": { "familyName": "GTWalsheimProLight", "familyGuid": "FontPlusUploaded|5e674382-25f8-11ec-89a1-0ea95f2d8915", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 1000, "ascent": 730, "variantGuid": "FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915", "variantName": "Gt-walsheim-light", "cssFamilyName": "GTWalsheimProLight-Gt--9tsaun87", "cssFileURL": "fonts\/1a48da7b81fd2b162abf1135bb287ee9\/GTWalsheimProLight-Gt--9tsaun87.css", "api": "FontPlusUploaded", "woffFileURL": null }, "FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915": { "familyName": "GTWalsheimProBold", "familyGuid": "FontPlusUploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 1000, "ascent": 750, "variantGuid": "FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915", "variantName": "Gt-walsheim-bold", "cssFamilyName": "GTWalsheimProBold-Gt-w-c8I368Pk", "cssFileURL": "fonts\/1419341033b30946a6acb6f0f5aa4d40\/GTWalsheimProBold-Gt-w-c8I368Pk.css", "api": "FontPlusUploaded", "woffFileURL": null }, "FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915": { "familyName": "GTWalsheimProMedium", "familyGuid": "FontPlusUploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 1000, "ascent": 750, "variantGuid": "FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915", "variantName": "Gt-walsheim-medium", "cssFamilyName": "GTWalsheimProMedium-Gt-yOW6hdWN", "cssFileURL": "fonts\/f7b7b112179e0dfa7611c797463da8ce\/GTWalsheimProMedium-Gt-yOW6hdWN.css", "api": "FontPlusUploaded", "woffFileURL": null }, "FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915": { "familyName": "GTWalsheimProRegular", "familyGuid": "FontPlusUploaded|61174bf9-25f8-11ec-89a1-0ea95f2d8915", "fontWeight": 400, "fontStyle": "normal", "unitsPerEm": 1000, "ascent": 740, "variantGuid": "FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915", "variantName": "Gt-walsheim-regular", "cssFamilyName": "GTWalsheimProRegular-G-u8gq0Pli", "cssFileURL": "fonts\/4ae1f40fb9126c1bb28ae96211f5f956\/GTWalsheimProRegular-G-u8gq0Pli.css", "api": "FontPlusUploaded", "woffFileURL": null } },
-            whiteLabeling: true,
-            isTrialAccount: false,
-            allowCommerceIntegration: false,
-            allowEmbeddedPlayerSdk: true,
-            allowAdaptiveLayouts: true,
+            issue: {"id":"1041327","slug":"experience-673e61659d8e5","name":"Global State of Social Media 2025","status":"published","creationDate":"2024-11-20T22:23:33.000Z","lastModifiedDate":"2024-12-17T01:20:57.000Z","deletionDate":null,"firstPublishedDate":"2024-12-09T23:00:07.000Z","createdByMemberId":"46629","firstPageThumbnailUrl":"\/\/media.ceros.com\/meltwater\/studio-thumbnails\/page-673e6164b5492.jpg","importLinkShared":false,"lastPublishedDate":"2024-12-17T01:22:15.000Z","lastModifiedByMemberId":"28696","lastPublishedByMemberId":"28696","passwordProtected":false,"isSSOProtected":false,"auth0UserId":null,"isTemplate":false,"templateSubtitle":null,"templateThumbnailUrl":null,"htmlLanguage":"en","lastUnpublishedDate":null,"resourceId":"673e6165-cf2750ef7deef","projectId":124994,"wipExperienceVersionId":4460003,"publishedExperienceVersionId":4514068,"primaryIssueAliasId":1477812,"lastUnpublishedByMemberId":null,"title":"Global State of Social Media 2025"},
+            docVersion: {"id":"4514068","slug":"experience-version-6760d247074dd","loadLowRes":true,"seoMode":"experience_and_embed","googleAnalyticsId":null,"committedJsonUrl":"http:\/\/media.ceros.com\/meltwater\/doc-version-json\/v11\/experience-version-6760d247074dd.js","themingBackgroundImageUri":null,"seoTitleKeywords":"","seoMetaKeywords":null,"seoMetaDescription":"","canonicalUrlOverride":"","editorPagesManifest":[{"uri":"\/v1\/account\/meltwater\/pages\/page-6760d247074f1","initiallyDisabled":false,"overrides":{"mobile":{"initiallyDisabled":false}},"thumbnail":"https:\/\/media.ceros.com\/meltwater\/page-thumbnails\/2024\/12\/17\/7a1f780ed3088bff02483f05a0bf1a77\/page-thumbnail.jpg?imageOpt=1&crop=870,326,x0,y0"}],"cdeExportUrl":null,"exportAppVersion":null,"creationDate":"2024-12-17T01:22:15.000Z","modificationDate":"2024-12-17T01:22:15.000Z","publishedDate":"2024-12-17T01:22:15.000Z","unsupportedBrowserRedirectUrl":"","ogTitle":"Global State of Social Media 2025","ogDescription":"","ogImageUrl":"https:\/\/media.ceros.com\/meltwater\/images\/2024\/12\/09\/da74e165f41280a6a0812eb3f30df31d\/global-fb-li-tw-social-a-1920x1080-1.png","twitterTitle":"Global State of Social Media 2025","twitterDescription":"","twitterImageUrl":"https:\/\/media.ceros.com\/meltwater\/images\/2024\/12\/09\/da74e165f41280a6a0812eb3f30df31d\/global-fb-li-tw-social-a-1920x1080-1.png","twitterHandle":"","lazyLoading":false,"tarExportUrl":null,"pageNamesInTitle":true,"mainContentLinkText":null,"textMode":"paragraph","zoomControlsEnabled":true,"requireUserConsentForAnalytics":0,"integrateWithCmp":0,"lineHeightCompatibility":"no_baseline_offset","playerServerSideRendering":"use_player_server_side_rendering","experienceId":1041327,"committedByMemberId":28696,"layoutSettings":{"layoutPrimarySetting":"device-type","maxTabletWidthBreakpoint":1280,"maxMobileWidthBreakpoint":800,"deviceTypeMissingVariantFallback":"desktop"},"carousel":{"enabled":false,"autoTransition":false,"autoTransitionDelay":"5"},"theming":{"arrowsEnabled":true,"swipeEnabled":false,"menuEnabled":false,"backgroundColor":"#FFFFFF","menuFgColor":"#FFFFFF","menuBgColor":"#000000","backgroundImage":null}},
+            fontManifest: {"Google|Roboto|400|normal":{"familyName":"Roboto","familyGuid":"Google|Roboto","fontWeight":400,"fontStyle":"normal","unitsPerEm":2048,"ascent":1536,"variantGuid":"Google|Roboto|400|normal","variantName":"Normal","cssFamilyName":"Roboto","api":"Google"},"FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBlack","familyGuid":"FontPlusUploaded|5cff9ad4-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5cffd35c-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-black","cssFamilyName":"GTWalsheimProBlack-Gt--QUAQjx2B","cssFileURL":"fonts\/c584bab0f30490bfe1dfc213b86ba9d2\/GTWalsheimProBlack-Gt--QUAQjx2B.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProLight","familyGuid":"FontPlusUploaded|5e674382-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":730,"variantGuid":"FontPlusUploaded|5e677f20-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-light","cssFamilyName":"GTWalsheimProLight-Gt--9tsaun87","cssFileURL":"fonts\/1a48da7b81fd2b162abf1135bb287ee9\/GTWalsheimProLight-Gt--9tsaun87.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProBold","familyGuid":"FontPlusUploaded|5ebcefcf-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5ebd293a-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-bold","cssFamilyName":"GTWalsheimProBold-Gt-w-c8I368Pk","cssFileURL":"fonts\/1419341033b30946a6acb6f0f5aa4d40\/GTWalsheimProBold-Gt-w-c8I368Pk.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProMedium","familyGuid":"FontPlusUploaded|5f889bc9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":750,"variantGuid":"FontPlusUploaded|5f88da37-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-medium","cssFamilyName":"GTWalsheimProMedium-Gt-yOW6hdWN","cssFileURL":"fonts\/f7b7b112179e0dfa7611c797463da8ce\/GTWalsheimProMedium-Gt-yOW6hdWN.css","api":"FontPlusUploaded","woffFileURL":null},"FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915":{"familyName":"GTWalsheimProRegular","familyGuid":"FontPlusUploaded|61174bf9-25f8-11ec-89a1-0ea95f2d8915","fontWeight":400,"fontStyle":"normal","unitsPerEm":1000,"ascent":740,"variantGuid":"FontPlusUploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915","variantName":"Gt-walsheim-regular","cssFamilyName":"GTWalsheimProRegular-G-u8gq0Pli","cssFileURL":"fonts\/4ae1f40fb9126c1bb28ae96211f5f956\/GTWalsheimProRegular-G-u8gq0Pli.css","api":"FontPlusUploaded","woffFileURL":null}},
+        whiteLabeling   : true,
+        isTrialAccount      : false,
+        allowCommerceIntegration  : false,
+        allowEmbeddedPlayerSdk    : true,
+        allowAdaptiveLayouts: true,
             commerceSettings: {
-                panelWidth: null,
-                panelHeight: null,
+            panelWidth      : null,
+            panelHeight     : null,
                 productUrl: '',
                 shoppingCartUrl: '',
             },
-            themeObj: {
-                arrowsEnabled: true,
-                swipeEnabled: false,
-                menuEnabled: false,
-                menuFgColor: '#FFFFFF',
-                menuBgColor: '#000000',
-                menuHoverOpacity: 0.6,
-                backgroundColor: '#FFFFFF',
-                backgroundImage:
-                    null
+                themeObj: {
+                arrowsEnabled    : true,
+                swipeEnabled     : false,
+                menuEnabled      : false,
+                    menuFgColor: '#FFFFFF',
+                    menuBgColor: '#000000',
+                    menuHoverOpacity: 0.6,
+                    backgroundColor: '#FFFFFF',
+                backgroundImage  :
+                        null
 
-            },
+                },
             googleFontUrl: '',
-            featureFlags: { "Password Protected Experiences": false, "Getty Image Integration": false, "Getty Video Integration": false, "Accessibility": false, "(BETA) Protected Preview": false, "Cookie Compliance": true, "Position Interactions": true, "Editor": true, "New Text Tool": true, "Studio API": false, "SSO Protected Experiences": false, "Studio Redesign": true, "(New Text Tool) List And Bullets": false, "(New Text Tool) Subscript And Superscript": false, "(New Text Tool) Html Element": true, "(New Text Tool) Object States": false, "(New Text Tool) Spellcheck": false, "Editor for Creators": false, "Remove window.eval": true, "Editor Image Crop And Resize": true, "Editor Debug Mode": false, "Improved Team Management": true, "(New Text Tool) Columns": true, "Open in MarkUp": true, "Create Account from Login": true, "Individual Accounts": true, "New Text Tool Experience Converter (requires New Text Tool)": true, "Studio Lite": true, "Intercom Support Chat": true, "Editor Sign Up": true, "Beamer": true, "Showcase Experience": false, "Component Library": true, "SDR Editor Invite": false, "Force Protected Experiences": false, "Request Feedback": false, "Editor Free For Import": true, "Home Screen": true, "Seismic Integration": false, "New Selection Behavior": false, "AI Features": true, "Experience Sharing": true, "Show Import Design Files": true, "Player Server Side Rendering": true, "Floating Toolbar": true, "Getty Library Integration": false, "Use Embed Modal": true, "Onboarding": true, "Use Modern IpadOS Scrolling": true, "Allow importing PDF design files": false, "Hubspot Styling": false, "Asset Library - Ceros Assets": false },
+            featureFlags: {"Password Protected Experiences":false,"Getty Image Integration":false,"Getty Video Integration":false,"Accessibility":false,"(BETA) Protected Preview":false,"Cookie Compliance":true,"Position Interactions":true,"Editor":true,"New Text Tool":true,"Studio API":false,"SSO Protected Experiences":false,"Studio Redesign":true,"(New Text Tool) List And Bullets":false,"(New Text Tool) Subscript And Superscript":false,"(New Text Tool) Html Element":true,"(New Text Tool) Object States":false,"(New Text Tool) Spellcheck":false,"Editor for Creators":false,"Remove window.eval":true,"Editor Image Crop And Resize":true,"Editor Debug Mode":false,"Improved Team Management":true,"(New Text Tool) Columns":true,"Open in MarkUp":true,"Create Account from Login":true,"Individual Accounts":true,"New Text Tool Experience Converter (requires New Text Tool)":true,"Studio Lite":true,"Intercom Support Chat":true,"Editor Sign Up":true,"Beamer":true,"Showcase Experience":false,"Component Library":true,"SDR Editor Invite":false,"Force Protected Experiences":false,"Request Feedback":false,"Editor Free For Import":true,"Home Screen":true,"Seismic Integration":false,"New Selection Behavior":false,"AI Features":true,"Experience Sharing":true,"Show Import Design Files":true,"Player Server Side Rendering":true,"Floating Toolbar":true,"Getty Library Integration":false,"Use Embed Modal":true,"Onboarding":true,"Use Modern IpadOS Scrolling":true,"Allow importing PDF design files":false,"Hubspot Styling":false,"Asset Library - Ceros Assets":false,"Spark Experiences in Admin":false},
             analyticsTrackers: {
-                cerosPlayerTracker: { enabled: true },
-                googleAnalyticsTracker: { "enabled": false },
-                googleTagManagerTracker: { "enabled": false },
-                marketoTracker: { enabled: true, accountId: '486-VOS-157' },
-                eloquaTracker: { enabled: false, siteId: '', cookieDomain: '' },
-                universalAnalyticsTracker: { enabled: false }
+                cerosPlayerTracker: {enabled: true },
+                googleAnalyticsTracker: {"enabled":false},
+                googleTagManagerTracker: {"enabled":false},
+                marketoTracker: {enabled: true, accountId: '486-VOS-157' },
+                eloquaTracker: {enabled: false, siteId: '', cookieDomain: ''},
+                universalAnalyticsTracker: {enabled: false }
             },
 
-
+        
             useOptimizedJs: true,
         };
     </script>
@@ -114,10 +114,11 @@
     <!--
       DISPLAY SETTINGS
     -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+        <meta name="viewport"
+                  content="width=device-width, initial-scale=1.0, minimum-scale=1.0"/>
     <meta name="apple-mobile-web-app-capable" content="yes">
 
-    <meta name="monitor-signature" content="monitor:player:html5" />
+    <meta name="monitor-signature" content="monitor:player:html5"/>
 
     <title>Global State of Social Media 2025</title>
 
@@ -125,27 +126,25 @@
 
 
 
-    <meta property="og:title" content="Global State of Social Media 2025" />
-    <meta property="og:image"
-        content="media/da74e165f41280a6a0812eb3f30df31d/global-fb-li-tw-social-a-1920x1080-1.png" />
-    <meta property="og:description" content="" />
-    <meta property="og:url" content="" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Global State of Social Media 2025"/>
+        <meta property="og:image" content="media/da74e165f41280a6a0812eb3f30df31d/global-fb-li-tw-social-a-1920x1080-1.png"/>
+    <meta property="og:description" content=""/>
+    <meta property="og:url" content=""/>
+    <meta property="og:type" content="website"/>
 
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Global State of Social Media 2025">
     <meta name="twitter:description" content="">
-    <meta name="twitter:image"
-        content="media/da74e165f41280a6a0812eb3f30df31d/global-fb-li-tw-social-a-1920x1080-1.png">
+        <meta name="twitter:image" content="media/da74e165f41280a6a0812eb3f30df31d/global-fb-li-tw-social-a-1920x1080-1.png">
 
     <script language="Javascript" id="docversion-request-script">
         window.docVersionRequest = window.jQuery.ajax({
-            url: "media/experience-version-6757799dec1c9.js",
-            dataType: 'jsonp',
-            jsonp: false,
-            cache: true,
-            jsonpCallback: "loadDocVersion_v1_account_meltwater_document_versions_experience_version_6757799dec1c9",
-            success: window.jQuery.noop
+            url           : "media/experience-version-6760d247074dd.js",
+            dataType      : 'jsonp',
+            jsonp         : false, 
+            cache         : true,  
+            jsonpCallback : "loadDocVersion_v1_account_meltwater_document_versions_experience_version_6760d247074dd",
+            success       : window.jQuery.noop 
         });
     </script>
 
@@ -154,10 +153,10 @@
     -->
 
 
-
+    
     <!-- BEGIN MARKETO INTEGRATION HTML -->
     <script>
-        (function () {
+        (function() {
             var s = document.createElement('script');
             s.type = 'text/javascript';
             s.async = true;
@@ -165,7 +164,7 @@
             //Makerto init was moved to MarketoAnalyticsTracker.js
             document.getElementsByTagName('head')[0].appendChild(s);
         })();
-
+    
     </script>
     <!-- END MARKETO INTEGRATION HTML -->
 
@@ -181,16 +180,22 @@
         Although the player itself no longer uses requirejs, users can still use requirejs with
         the SDK. Therefore, we need to continue including it here... for now...
     -->
-    <script type="text/javascript" crossorigin="anonymous"
+    <script
+        type="text/javascript"
+        crossorigin="anonymous"
         src="assets/player/shared/libs/require/require-min.b03b66057d7df9b2cc9aa9c4c18aa569.js">
-        </script>
+    </script>
 
-    <script type="text/javascript" async crossorigin="anonymous" charset="UTF-8"
-        src="assets/player/applications/html5-player/bootstrap-optimized.2428535bf0d77c97663d368b89188b6a.js">
-        </script>
+    <script
+            type="text/javascript"
+            async
+            crossorigin="anonymous"
+            charset="UTF-8"
+            src="assets/player/applications/html5-player/bootstrap-optimized.5eafdb7163353899d0a60adb42871eaf.js">
+    </script>
 
     <link rel="stylesheet" type="text/css"
-        href="assets/player/applications/html5-player/css/html5-player.7278ccefe072e8637050154915868dd7.css" />
+          href="assets/player/applications/html5-player/css/html5-player.7278ccefe072e8637050154915868dd7.css"/>
 
     <style>
         body {
@@ -203,222 +208,103 @@
     </style>
 
 </head>
-
 <body>
 
 
 
 
     <noscript>
+        
+            <div class="page"><p class="text-plus-component">State of Social Media Report</p>
+<p class="text-plus-component">2025</p>
+<p class="text-plus-component">Global trends in social media</p>
+<p class="text-plus-component">Social Media Business Trends for 2025</p>
+<p class="text-plus-component">The annual State of Social Media report explores the prevailing trends and challenges shaping the current state of social media, with insights to help social media managers and marketing directors make informed and strategic decisions for 2024 and beyond.
 
-        <div class="page">
-            <p class="text-plus-component">State of Social Media Report</p>
-            <p class="text-plus-component">2025</p>
-            <p class="text-plus-component">Global trends in social media</p>
-            <p class="text-plus-component">Social Media Business Trends for 2025</p>
-            <p class="text-plus-component">The annual State of Social Media report explores the prevailing trends and
-                challenges shaping the current state of social media, with insights to help social media managers and
-                marketing directors make informed and strategic decisions for 2024 and beyond.
-
-                Thousands of social media practitioners, directors, and managers from around the world participated in a
-                global survey, providing insight into how they view the contemporary social media landscape.</p>
-            <p class="text-plus-component">Download the full report</p>
-            <p class="text-plus-component"> of companies see social media playing a more important role in 2025</p>
-            <p class="text-plus-component">66% of respondents say that team bandwidth is their biggest social media
-                challenge.</p>
-            <p class="text-plus-component">69% of businesses manage all of their social media efforts in-house.</p>
-            <p class="text-plus-component">A majority of respondents (45%) plan to invest less time on X (formerly
-                Twitter), and more time on Instagram & LinkedIn.</p>
-            <p class="text-plus-component">An overwhelming 59% of respondents plan to increase their use of AI tools in
-                2024.</p>
-            <p class="text-plus-component">Our solutions let social media, PR, and marketing pros turn stats into
-                strategies. See how our suite takes you from data to insights in seconds with a free demo.</p>
-            <p class="text-plus-component">Give the Meltwater Suite a spin</p>
-            <p class="text-plus-component">Learn how the world’s marketing teams are thinking about social media in
-                2025.</p>
-            <p class="text-plus-component">Download the Global Report</p>
-            <p class="text-plus-component">Americas</p>
-            <p class="text-plus-component">A majority of respondents are planning to either increase their social media
-                budget, or keep it the same in 2024. Only 6% say they see social media playing a less important going
-                forward. B2C companies show the highest interest in increasing their budget.</p>
-            <p class="text-plus-component">Employee bandwidth is a shared concern among all companies (66%),
-                particularly among NGOs (75%).</p>
-            <p class="text-plus-component">A majority of survey respondents (69%) say that they operate social media
-                with an entirely in-house team. Only 2% outsource everything and 6% outsource about half of the work.
-            </p>
-            <p class="text-plus-component">When we asked which platforms companies plan to invest more time in in 2024,
-                only 14% indicated that X is a priority, while 45% say that they actively plan to spend less time on the
-                platform.</p>
-            <p class="text-plus-component">AI's rapid growth and increased sophistication have caused a stir of
-                excitement, trepidation, and general interest among marketers. While most people are eager to
-                experiment, 23% were unsure about how they'd use these tools in 2024, and 16% said they would not rely
-                more on them.</p>
-            <img src="media/92eca28e6e004a65fe4e75f7cd2d4d6a/processed-svg-pie-chart1.svg" alt=""
-                class="image-component" />
-            <p class="text-plus-component">Which factors are the most restrictive when it comes to maximizing your
-                social media management?</p>
-            <p class="text-plus-component">Employee Bandwidth</p>
-            <p class="text-plus-component">Time</p>
-            <p class="text-plus-component">Adequate Tools</p>
-            <p class="text-plus-component">Costs</p>
-            <p class="text-plus-component">49%</p>
-            <p class="text-plus-component">58%</p>
-            <p class="text-plus-component">25%</p>
-            <img src="media/f573a54fd17e294ea09b782b6d9689b3/image.svg" alt="" class="image-component" />
-            <img src="media/51ca425571ace3e698fae564bb663fdb/sos-header-img-full.png" alt="" class="image-component" />
-            <img src="media/56329b984699eeb9c16be7338cca9fe2/processed-svg-arrows-icon.svg" alt=""
-                class="image-component" />
-            <p class="text-plus-component">Is there a channel where you plan to invest more time in 2024?</p>
-            <p class="text-plus-component">TikTok</p>
-            <p class="text-plus-component">Instagram</p>
-            <p class="text-plus-component">X (Formerly Twitter) </p>
-            <p class="text-plus-component">Facebook</p>
-            <p class="text-plus-component">Snapchat</p>
-            <p class="text-plus-component">LinkedIn</p>
-            <p class="text-plus-component">Pinterest</p>
-            <img src="media/71ab23ab53d8b10658e78f4a267cb18e/image.svg" alt="" class="image-component" />
-            <p class="text-plus-component">27%</p>
-            <p class="text-plus-component">14%</p>
-            <p class="text-plus-component">36%</p>
-            <p class="text-plus-component">50%</p>
-            <p class="text-plus-component">2%</p>
-            <p class="text-plus-component">50%</p>
-            <p class="text-plus-component">5%</p>
-            <p class="text-plus-component">LESS TIME</p>
-            <p class="text-plus-component">MORE TIME</p>
-            <p class="text-plus-component">Pinterest</p>
-            <p class="text-plus-component">2%</p>
-            <p class="text-plus-component">LinkedIn</p>
-            <p class="text-plus-component">4%</p>
-            <p class="text-plus-component">Snapchat</p>
-            <p class="text-plus-component">3%</p>
-            <p class="text-plus-component">TikTok</p>
-            <p class="text-plus-component">5%</p>
-            <p class="text-plus-component">Instagram</p>
-            <p class="text-plus-component">7%</p>
-            <p class="text-plus-component">X (Formerly Twitter) </p>
-            <p class="text-plus-component">45%</p>
-            <p class="text-plus-component">Facebook</p>
-            <p class="text-plus-component">29%</p>
-            <p class="text-plus-component">Is there a channel where you plan to invest less time in 2024?</p>
-            <img src="media/f80afe3666a3ab89d036ce30b1fe3664/image.svg" alt="" class="image-component" />
-            <img src="media/88ef4d8077dbc069ab4b5da00f2fa520/image.svg" alt="" class="image-component" />
-            <img src="media/e8716a71dc7e368b20bd4eebb160b2d8/processed-svg-image.svg" alt="" class="image-component" />
-            <img src="media/733a70ea377c1c52b0be98da5607c844/image.svg" alt="" class="image-component" />
-            <img src="media/58b44b09cf90306b293d1b7950062b6a/image.svg" alt="" class="image-component" />
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">Asia Pacific</p>
-            <p class="text-plus-component">Europe, Middle East, Africa</p>
-            <p class="text-plus-component">United States</p>
-            <p class="text-plus-component">Germany</p>
-            <p class="text-plus-component">United Kingdom</p>
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">State of Social Media</p>
-            <p class="text-plus-component">State of Social Media Report</p>
-            <p class="text-plus-component">23%</p>
-            <p class="text-plus-component">16%</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">SCHEDULE A DEMO</p>
-            <img src="media/8f50bc57ab0475ab88a081aba29d7921/global-lp-1920x1250-full.png" alt=""
-                class="image-component" />
-            <img src="media/5445b2740f187865f1172dc3cc7f271a/amer-lp-1920x1250-full.png" alt=""
-                class="image-component" />
-            <img src="media/edfeb77e6ff277c74813da3c0b6248d2/screenshot-2023-12-29-at-10-59-48-am-full.png" alt=""
-                class="image-component" />
-            <img src="media/1d7dac30fbdd19e8e40b1a02e76fb782/emea-lp-1920x1250-full.png" alt=""
-                class="image-component" />
-            <img src="media/a03070e29187a57204084cc78a5026d8/screenshot-2023-12-29-at-11-27-19-am-full.png" alt=""
-                class="image-component" />
-            <img src="media/75d626f90ff1058022560b0d39adf654/screenshot-2023-12-29-at-11-55-09-am-full.png" alt=""
-                class="image-component" />
-            <img src="media/978217fca6498594ea8d5f36c436f674/screenshot-2023-12-29-at-12-01-45-pm-full.png" alt=""
-                class="image-component" />
-            <p class="text-plus-component">Global</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">Download the report</p>
-            <p class="text-plus-component">Video content is the top priority for of social media and marketing teams</p>
-            <p class="text-plus-component">Monitoring is the top reason companies use social listening</p>
-            <p class="text-plus-component"> of companies use Instagram ahead of LinkedIn and Facebook</p>
-            <p class="text-plus-component">Read Last Year’s Report</p>
-            <p class="text-plus-component">Looking for the 2024 State of Social Media Report? Click below to access
-                last year’s global, regional, and country reports.</p>
-            <p class="text-plus-component">Explore 2024 data</p>
-            <img src="media/52dccc3bc7d5a08b2766d068adb38cb8/processed-svg-social-media-icon.svg" alt=""
-                class="image-component" />
-            <img src="media/158cd427cbc86ec3292ca6b6c1fdbefe/processed-svg-video-content-icon.svg" alt=""
-                class="image-component" />
-            <img src="media/4852efce62e5093f038e0a9025861047/processed-svg-social-media-icon.svg" alt=""
-                class="image-component" />
-            <img src="media/7f4f0ee5b144982673f39307ece3efd5/processed-svg-brand-reputation-icon.svg" alt=""
-                class="image-component" />
-            <img src="media/b1f6eed6d1e96f744f499d6460d52d88/screenshot-2024-11-25-at-5-03-15-pm-full.png" alt=""
-                class="image-component" />
-            <p class="text-plus-component">State of Social Media Report</p>
-            <p class="text-plus-component">Americas</p>
-            <p class="text-plus-component">State of Social Media Report</p>
-            <p class="text-plus-component">Europe, Middle East, Africa</p>
-            <img src="media/c4d84ad84c69a5bed7bf13d955ebf296/processed-svg-image.svg" alt="" class="image-component" />
-            <img src="media/9739d3475269d4db0dc6d43fcc2d9a03/divider-purple-full.png" alt="" class="image-component" />
-            <img src="media/9739d3475269d4db0dc6d43fcc2d9a03/divider-purple-full.png" alt="" class="image-component" />
-            <p class="text-plus-component">76%</p>
-            <p class="text-plus-component">80%</p>
-            <p class="text-plus-component">84%</p>
-            <p class="text-plus-component">brand reputation</p>
-            <img src="media/12dc7988c15e411fc2d7c0488b3d03d5/global-lp-1920x1250-1-full.png" alt=""
-                class="image-component" />
-            <img src="media/6522279798d8c1ee435983c05ad4bbf0/emea-lp-1920x1250-2-full.png" alt=""
-                class="image-component" />
-        </div>
+Thousands of social media practitioners, directors, and managers from around the world participated in a global survey, providing insight into how they view the contemporary social media landscape.</p>
+<p class="text-plus-component">Download the full report</p>
+<p class="text-plus-component">          of companies see social media playing a more important role in 2025</p>
+<p class="text-plus-component">Our solutions let social media, PR, and marketing pros turn stats into strategies. See how our suite takes you from data to insights in seconds with a free demo.</p>
+<p class="text-plus-component">Give the Meltwater Suite a spin</p>
+<p class="text-plus-component">Learn how the world’s marketing teams are thinking about social media in 2025.</p>
+<p class="text-plus-component">Download the Global Report</p>
+<img src="media/51ca425571ace3e698fae564bb663fdb/sos-header-img-full.png" alt=""  class="image-component"/>
+<img src="media/56329b984699eeb9c16be7338cca9fe2/processed-svg-arrows-icon.svg" alt=""  class="image-component"/>
+<p class="text-plus-component">State of Social Media Report</p>
+<p class="text-plus-component">SCHEDULE A DEMO</p>
+<img src="media/8f50bc57ab0475ab88a081aba29d7921/global-lp-1920x1250-full.png" alt=""  class="image-component"/>
+<img src="media/5445b2740f187865f1172dc3cc7f271a/amer-lp-1920x1250-full.png" alt=""  class="image-component"/>
+<img src="media/1d7dac30fbdd19e8e40b1a02e76fb782/emea-lp-1920x1250-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">Global</p>
+<p class="text-plus-component">Download the report</p>
+<p class="text-plus-component">Video content is the top priority for            of social media and marketing teams</p>
+<p class="text-plus-component">Monitoring                                   is the top reason companies use social listening</p>
+<p class="text-plus-component">           of companies use Instagram ahead of LinkedIn and Facebook</p>
+<p class="text-plus-component">Read Last Year’s Report</p>
+<p class="text-plus-component">Looking for the 2024 State of Social Media Report? Click below to access last year’s global, regional, and country reports.</p>
+<p class="text-plus-component">Explore 2024 data</p>
+<img src="media/52dccc3bc7d5a08b2766d068adb38cb8/processed-svg-social-media-icon.svg" alt=""  class="image-component"/>
+<img src="media/158cd427cbc86ec3292ca6b6c1fdbefe/processed-svg-video-content-icon.svg" alt=""  class="image-component"/>
+<img src="media/4852efce62e5093f038e0a9025861047/processed-svg-social-media-icon.svg" alt=""  class="image-component"/>
+<img src="media/7f4f0ee5b144982673f39307ece3efd5/processed-svg-brand-reputation-icon.svg" alt=""  class="image-component"/>
+<img src="media/b1f6eed6d1e96f744f499d6460d52d88/screenshot-2024-11-25-at-5-03-15-pm-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">State of Social Media Report</p>
+<p class="text-plus-component">Americas</p>
+<p class="text-plus-component">State of Social Media Report</p>
+<p class="text-plus-component">Europe, Middle East, Africa</p>
+<img src="media/c4d84ad84c69a5bed7bf13d955ebf296/processed-svg-image.svg" alt=""  class="image-component"/>
+<img src="media/9739d3475269d4db0dc6d43fcc2d9a03/divider-purple-full.png" alt=""  class="image-component"/>
+<img src="media/9739d3475269d4db0dc6d43fcc2d9a03/divider-purple-full.png" alt=""  class="image-component"/>
+<p class="text-plus-component">76%</p>
+<p class="text-plus-component">80%</p>
+<p class="text-plus-component">84%</p>
+<p class="text-plus-component">brand reputation</p>
+<img src="media/12dc7988c15e411fc2d7c0488b3d03d5/global-lp-1920x1250-1-full.png" alt=""  class="image-component"/>
+<img src="media/6522279798d8c1ee435983c05ad4bbf0/emea-lp-1920x1250-2-full.png" alt=""  class="image-component"/></div>
     </noscript>
 
 
-    <div id="main"></div>
-    <div id="backgroundContainer"></div>
+<div id="main"></div>
+<div id="backgroundContainer"></div>
 
 
     <!-- BEGIN CUSTOM HTML -->
     <script>
-        (function () {
-            'use strict';
+(function() {
+'use strict';
 
-            require.config({
-                paths: {
-                    CerosSDK: "//sdk.ceros.com/standalone-player-sdk-v5.min"
-                }
-            });
+require.config({
+    paths: {
+        CerosSDK: "//sdk.ceros.com/standalone-player-sdk-v5.min"
+    }
+});
 
-            require(['CerosSDK'], function (CerosSDK) {
-                CerosSDK.findExperience()
-                    .fail(function (error) {
-                        console.error(error);
-                    })
-                    .done(function (experience) {
-                        /// Your Code Here
-                        var componentClickedCallback = function (component) {
-                            const eligible = ['673f99bee604e', '658f1da01798a', '658f1b191797d', '658f1b221797f'];
-                            if (eligible.includes(component.id)) {
-                                console.log('showing form');
-                                window.top.postMessage('show-form', 'https://www.meltwater.com');
-                            }
-                            //console.log('componentClickedCallback: ', component);
-                        }
-                        experience.on(CerosSDK.EVENTS.CLICKED, componentClickedCallback);
-                    });
-            });
+require(['CerosSDK'], function(CerosSDK) {
+  CerosSDK.findExperience()
+  .fail(function(error) {
+    console.error(error);
+  })
+  .done(function(experience) {
+    /// Your Code Here
+    var componentClickedCallback = function(component){
+      const eligible = ['658f1da01798a', '658f1b191797d', '658f1b201797e', '658f1b221797f', '658f1b2a17982', '658f1b2a17981', '658f1b2a17980', '654965487aab5', '657cc909f6ee3', '657cc9cff6ee8', '657cca51f6eec', '657cca7bf6ef0', '657ccae3f6ef4'];
+      if(eligible.includes(component.id))
+      {
+        console.log('showing form');
+        window.top.postMessage('show-form', 'https://www.meltwater.com');
+      }
+      //console.log('componentClickedCallback: ', component);
+    }
+    experience.on(CerosSDK.EVENTS.CLICKED, componentClickedCallback);
+  });
+});
 
-        })();
-    </script>
+})();
+</script>
     <!-- END CUSTOM HTML -->
 
 
 
     <div id="page-transition-aria-live" class="sr-only" aria-live="assertive"></div>
 </body>
-
 </html>
