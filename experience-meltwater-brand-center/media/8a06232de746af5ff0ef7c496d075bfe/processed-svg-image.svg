@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" id="Isolation_Mode6650ff78650d9" data-name="Isolation Mode" viewBox="0 0 63.95 64" aria-hidden="true" width="63px" height="64px">
+  <defs><linearGradient class="cerosgradient" data-cerosgradient="true" id="CerosGradient_idf454f0ec8" gradientUnits="userSpaceOnUse" x1="50%" y1="100%" x2="50%" y2="0%"><stop offset="0%" stop-color="#d1d1d1"/><stop offset="100%" stop-color="#d1d1d1"/></linearGradient><linearGradient/>
+    <style>
+      .cls-1-6650ff78650d9{
+        fill: none;
+        stroke: #333;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 2px;
+      }
+    </style>
+  </defs>
+  <g id="recruitment6650ff78650d9">
+    <circle class="cls-1-6650ff78650d9" cx="14.95" cy="53" r="10"/>
+    <path class="cls-1-6650ff78650d9" d="M14.95,59c-3.31,0-6-2.69-6-6"/>
+    <path class="cls-1-6650ff78650d9" d="M24.48,49.97l-1.39-6.64c-1.14-6.33-4.28-8.33-8.14-8.33s-7,2-8.14,8.33l-1.39,6.64"/>
+    <circle class="cls-1-6650ff78650d9" cx="48.95" cy="53" r="10"/>
+    <path class="cls-1-6650ff78650d9" d="M48.95,59c3.31,0,6-2.69,6-6"/>
+    <path class="cls-1-6650ff78650d9" d="M39.42,49.97l1.39-6.64c1.14-6.33,4.28-8.33,8.14-8.33s7,2,8.14,8.33l1.39,6.64"/>
+    <circle class="cls-1-6650ff78650d9" cx="31.95" cy="45" r="2"/>
+    <path class="cls-1-6650ff78650d9" d="M24.95,51c2.76,0,5-2.24,5-5v-1"/>
+    <path class="cls-1-6650ff78650d9" d="M38.95,51c-2.76,0-5-2.24-5-5v-1"/>
+    <path class="cls-1-6650ff78650d9" d="M23.48,45.2c1.86-.89,5.16-2.2,8.47-2.2s6.61,1.31,8.47,2.2"/>
+    <path class="cls-1-6650ff78650d9" d="M31.95,21c-2.76,0-5-2.41-5-5.38v-3.95c0-2.58,2.24-4.67,5-4.67s5,2.09,5,4.67v3.95c0,2.97-2.24,5.38-5,5.38Z"/>
+    <path class="cls-1-6650ff78650d9" d="M20.95,32v-1c0-2.18,1.22-6.25,3.67-7.5l4.89-2.5h4.89l4.89,2.5c2.45,1.25,3.67,5.32,3.67,7.5v1"/>
+    <path class="cls-1-6650ff78650d9" d="M51.95,21c-2.76,0-5-2.41-5-5.38v-3.95c0-2.58,2.24-4.67,5-4.67s5,2.09,5,4.67v3.95c0,2.97-2.24,5.38-5,5.38Z"/>
+    <path class="cls-1-6650ff78650d9" d="M45,23.3l4.5-2.3h4.89l4.89,2.5c2.45,1.25,3.67,5.32,3.67,7.5v12"/>
+    <path class="cls-1-6650ff78650d9" d="M12,21c2.76,0,5-2.41,5-5.38v-3.95c0-2.58-2.24-4.67-5-4.67s-5,2.09-5,4.67v3.95c0,2.97,2.24,5.38,5,5.38Z"/>
+    <path class="cls-1-6650ff78650d9" d="M18.95,23.3l-4.5-2.3h-4.89l-4.89,2.5c-2.45,1.25-3.67,5.32-3.67,7.5v12"/>
+    <path class="cls-1-6650ff78650d9" d="M26.63,4c-.72-1.75-2.53-3-4.66-3s-3.94,1.25-4.66,3"/>
+    <path class="cls-1-6650ff78650d9" d="M20.97,14.88c.32.07.66.12,1,.12s.68-.05,1-.12"/>
+    <path class="cls-1-6650ff78650d9" d="M46.63,4c-.72-1.75-2.53-3-4.66-3s-3.94,1.25-4.66,3"/>
+    <path class="cls-1-6650ff78650d9" d="M40.97,14.88c.32.07.66.12,1,.12s.68-.05,1-.12"/>
+  </g>
+</svg>
