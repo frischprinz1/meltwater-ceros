@@ -21892,7 +21892,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://docs.google.com/presentation/d/1IjK5vErOizl7kI83eu7bhzNaOnlcAkAeVdxeVZH9L0Y/edit?usp=sharing',
+                            url: 'https://docs.google.com/presentation/d/1zcdYfZPwPzQ5lic47TbyYhYLsCu2qUEDlMKikzZcvBo/edit?usp=sharing',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -22064,7 +22064,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://docs.google.com/presentation/d/1IjK5vErOizl7kI83eu7bhzNaOnlcAkAeVdxeVZH9L0Y/edit?usp=sharing',
+                            url: 'https://docs.google.com/presentation/d/1zcdYfZPwPzQ5lic47TbyYhYLsCu2qUEDlMKikzZcvBo/edit?usp=sharing',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -22303,7 +22303,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://www.dropbox.com/scl/fi/dloexiybo9f93mjhfz6re/2024-Corporate-Slide-Template.pptx?rlkey=styu1iog9pgj7uqchyrajo8j0&dl=0',
+                            url: 'https://www.dropbox.com/scl/fi/b3x4gzxyxbye9sb8ua8p2/2025-MW-Powerpoint-Template.pptx?rlkey=pt588y25enk82w509rakv4e3a&st=mdro6auf&dl=0',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -22492,7 +22492,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://www.dropbox.com/scl/fi/dloexiybo9f93mjhfz6re/2023-Corporate-Slide-Template.pptx?rlkey=d9ewbxkotp8ri07mp5ba2o1wu&dl=0',
+                            url: 'https://www.dropbox.com/scl/fi/b3x4gzxyxbye9sb8ua8p2/2025-MW-Powerpoint-Template.pptx?rlkey=pt588y25enk82w509rakv4e3a&st=mdro6auf&dl=0',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
