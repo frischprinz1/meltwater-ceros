@@ -21892,7 +21892,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://docs.google.com/presentation/d/1zcdYfZPwPzQ5lic47TbyYhYLsCu2qUEDlMKikzZcvBo/edit?usp=sharing',
+                            url: 'https://docs.google.com/presentation/d/18KdaCfJMPlFeW7Lt5r5Eu7-IREGBxOFN4Rd7lwBnzi0/edit?usp=sharing',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -22064,7 +22064,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66b524e
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://docs.google.com/presentation/d/1zcdYfZPwPzQ5lic47TbyYhYLsCu2qUEDlMKikzZcvBo/edit?usp=sharing',
+                            url: 'https://docs.google.com/presentation/d/18KdaCfJMPlFeW7Lt5r5Eu7-IREGBxOFN4Rd7lwBnzi0/edit?usp=sharing',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
