@@ -5108,7 +5108,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_6769833
                     transition: null,
                     htmlTag: 'p',
                     textContent:
-                        'Products shown on the Grid\u00ae for \nInfluencer Marketing Platforms have \nreceived a minimum of 10 reviews/ratings \nin data gathered by February 25, 2025. Products are ranked by customer \nsatisfaction (based on user reviews) \nand market presence (based on market \nshare, seller size, and social impact) \nand placed into four categories on \nthe Grid\u00ae: Leader, High Performer, \nContender, Niche.',
+                        'Products shown on the Grid\u00ae for \nInfluencer Marketing Platforms have \nreceived a minimum of 10 reviews/ratings \nin data gathered by May 27, 2025. Products are ranked by customer \nsatisfaction (based on user reviews) \nand market presence (based on market \nshare, seller size, and social impact) \nand placed into four categories on \nthe Grid\u00ae: Leader, High Performer, \nContender, Niche.',
                     textSpans: [{ letterSpacing: -30, index: 0, length: 389 }],
                     defaultSpan: {
                         fontColor: '#4C4D4F',
@@ -10722,9 +10722,9 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_6769833
                     shape: 'square',
                     title: 'Square Shape',
                     x: 292,
-                    y: 1473,
+                    y: 1482,
                     width: 190,
-                    height: 8,
+                    height: 7,
                     border: { radius: 0, width: 2, color: '#FF6221' },
                     background: { color: 'rgba(209, 209, 209, 0)' },
                     id: '62feadcfe9f40',
