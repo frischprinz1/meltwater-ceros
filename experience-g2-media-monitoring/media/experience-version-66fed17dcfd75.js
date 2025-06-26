@@ -2868,7 +2868,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     width: 252,
                     height: 30,
                     id: 'eaf62a2ada8d44a8a7573b0d7b3b87d2',
-                    title: ' G2 Report  | Spring 2025',
+                    title: ' G2 Report  | Summer 2025',
                     avocodeConvertedComponent: true,
                     opacity: 1,
                     visible: true,
@@ -2899,7 +2899,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                         variantGuid: 'Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915',
                     },
                     textSpans: [{ letterSpacing: 15, index: 0, length: 23 }],
-                    textContent: ' G2 Report  | Spring 2025',
+                    textContent: ' G2 Report  | Summer 2025',
                     justify: 'left',
                     leading: 24,
                     border: [],
@@ -9576,7 +9576,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     transition: null,
                     htmlTag: 'p',
                     textContent:
-                        'Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by February 25, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.',
+                        'Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by May 27, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.',
                     textSpans: [
                         { letterSpacing: -40, index: 0, length: 444, fontColor: '#000000' },
                         {
@@ -19836,7 +19836,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     shape: 'square',
                     title: 'Square Shape',
                     x: 285,
-                    y: 1412,
+                    y: 1429,
                     width: 189,
                     height: 9,
                     border: { radius: 0, width: 3, color: '#FF6221' },
@@ -20728,7 +20728,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     overrides: [],
                 },
                 '632cc9d7b093c': {
-                    title: 'g2-influnceer-marketing-grid-winter-2025.png',
+                    title: 'g2-influnceer-marketing-grid.png',
                     progress: 100,
                     type: 'image-component',
                     x: 9,
@@ -23900,27 +23900,27 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                 },
                 {
                     id: '/v1/account/meltwater/images/2024-09-24-b160ccdc70f8948c9320061f089751ef-screen-shot-2024-09-24-at-12-21-58-pm-png',
-                    url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid-winter-2025.png',
+                    url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid.png',
                     original: { width: 1548, height: 818 },
                     mimetype: 'image/png',
                     thumbnails: {
                         full: {
-                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid-winter-2025.png',
+                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid.png',
                             width: 1548,
                             height: 818,
                         },
                         half: {
-                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid-winter-2025.png',
+                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid.png',
                             width: 774,
                             height: 409,
                         },
                         quarter: {
-                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid-winter-2025.png',
+                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid.png',
                             width: 387,
                             height: 205,
                         },
                         tenth: {
-                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid-winter-2025.png',
+                            url: 'media/3b8817c155f43126a1ea189e17572739/g2-influnceer-marketing-grid.png',
                             width: 155,
                             height: 82,
                         },
