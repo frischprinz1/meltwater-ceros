@@ -19836,7 +19836,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     shape: 'square',
                     title: 'Square Shape',
                     x: 285,
-                    y: 1414,
+                    y: 1429,
                     width: 189,
                     height: 9,
                     border: { radius: 0, width: 3, color: '#FF6221' },
