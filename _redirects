@@ -10,8 +10,8 @@
 /experience-g2-media-monitoring/p/* /experience-g2-media-monitoring
 /experience-g2-pr-analytics/p/* /experience-g2-pr-analytics
 /experience-global-state-of-social-media/p/* /experience-global-state-of-social-media
-/experience-meltwater-brand-center/p/* /experience-meltwater-brand-center
-/experience-meltwater-talent-asset-center/p/* /experience-meltwater-talent-asset-center
+/experience-meltwater-brand-center/* https://corporate.meltwater.com/brand
+/experience-meltwater-talent-asset-center/* https://corporate.meltwater.com/talent
 /experience-pr-in-the-age-of-influence/p/* /experience-pr-in-the-age-of-influence
 /experience-social-media-infographics/p/* /experience-social-media-infographics
 /experience-social-media-sizes-interactive-infographic/p/* /experience-social-media-sizes-interactive-infographic
