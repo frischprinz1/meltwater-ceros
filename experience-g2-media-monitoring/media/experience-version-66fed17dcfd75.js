@@ -6294,7 +6294,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     width: 134,
                     height: 20,
                     id: '62b361d09179e',
-                    title: 'TAKE A 15-MINUTE TOUR',
+                    title: 'DOWNLOAD PDF',
                     avocodeConvertedComponent: true,
                     opacity: 1,
                     visible: true,
@@ -6324,7 +6324,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                         variantGuid: 'Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915',
                     },
                     textSpans: [],
-                    textContent: 'TAKE A 15-MINUTE TOUR',
+                    textContent: 'DOWNLOAD PDF',
                     justify: 'center',
                     leading: 16,
                     border: [],
@@ -6437,7 +6437,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://www.meltwater.com/en/request-demo?utm_source=direct&utm_medium=content&utm_campaign=direct-content&utm_content=content-download-demo-request&term=g2_media_monitoring_report_winter_2024',
+                            url: '../experience-g2-media-monitoring/downloadable_pdf/Fall_2025_G2_Media-Monitoring_Report_Meltwater.pdf',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
