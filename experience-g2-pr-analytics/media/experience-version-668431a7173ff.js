@@ -2948,7 +2948,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     width: 134,
                     height: 24,
                     id: '62b361d09179e',
-                    title: 'TAKE A 15-MINUTE TOUR ',
+                    title: 'DOWNLOAD PDF',
                     avocodeConvertedComponent: true,
                     opacity: 1,
                     visible: true,
@@ -2978,7 +2978,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                         variantGuid: 'Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915',
                     },
                     textSpans: [],
-                    textContent: 'TAKE A 15-MINUTE TOUR\n',
+                    textContent: 'DOWNLOAD PDF',
                     justify: 'center',
                     leading: 16,
                     border: [],
@@ -3070,7 +3070,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                 },
                 '62b361d09179d': {
                     type: 'hotspot-component',
-                    title: 'Take 15 min tour hotspot',
+                    title: 'Download PDF',
                     x: 0,
                     y: 0,
                     width: 148,
@@ -3091,7 +3091,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://www.meltwater.com/en/request-demo?utm_source=direct&utm_medium=content&utm_campaign=direct-content&utm_content=content-download-demo-request&term=g2_pr_analytics_report_winter_2024',
+                            url: '../../experience-g2-pr-analytics/downloadable_pdf/Fall_2025_G2_PR-Analytics_Report_Meltwater.pdf',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
