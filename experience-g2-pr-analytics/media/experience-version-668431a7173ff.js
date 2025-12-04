@@ -2336,7 +2336,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                         variantGuid: 'Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915',
                     },
                     textSpans: [{ letterSpacing: 15, index: 0, length: 25 }],
-                    textContent: 'G2 Report | Fall 2025',
+                    textContent: 'G2 Report | WINTER 2026',
                     justify: 'left',
                     leading: 24,
                     border: [],
@@ -3091,7 +3091,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     interactions: [
                         {
                             trigger: 'click',
-                            url: '../../experience-g2-pr-analytics/downloadable_pdf/Fall_2025_G2_PR-Analytics_Report_Meltwater.pdf',
+                            url: '../../experience-g2-pr-analytics/downloadable_pdf/G2-PR-Analytics-Winter-2026-Ebook.pdf',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -5057,7 +5057,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     transition: null,
                     htmlTag: 'p',
                     textContent:
-                        'Products shown on the Grid\u00ae for PR Analytics have received a minimum \nof 10 reviews/ratings in data gathered by August 12, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, \nseller size, and social impact) \nand placed into four categories \non the Grid\u00ae: Leader, Higher \nPerformer, Contender, and Niche.\n',
+                        'Products shown on the Grid\u00ae for PR Analytics have received a minimum \nof 10 reviews/ratings in data gathered by November 4, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, \nseller size, and social impact) \nand placed into four categories \non the Grid\u00ae: Leader, Higher \nPerformer, Contender, and Niche.\n',
                     textSpans: [{ letterSpacing: -20, index: 0, length: 370 }],
                     defaultSpan: {
                         fontColor: '#4C4D4F',

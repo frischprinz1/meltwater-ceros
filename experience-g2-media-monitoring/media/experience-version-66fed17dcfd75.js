@@ -2868,7 +2868,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     width: 252,
                     height: 30,
                     id: 'eaf62a2ada8d44a8a7573b0d7b3b87d2',
-                    title: ' G2 Report  | FALL 2025',
+                    title: ' G2 Report  | WINTER 2026',
                     avocodeConvertedComponent: true,
                     opacity: 1,
                     visible: true,
@@ -2899,7 +2899,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                         variantGuid: 'Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915',
                     },
                     textSpans: [{ letterSpacing: 15, index: 0, length: 23 }],
-                    textContent: ' G2 Report  | FALL 2025',
+                    textContent: ' G2 Report  | WINTER 2026',
                     justify: 'left',
                     leading: 24,
                     border: [],
@@ -9576,7 +9576,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     transition: null,
                     htmlTag: 'p',
                     textContent:
-                        'Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by August 12, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.',
+                        'Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by November 4, 2025. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.',
                     textSpans: [
                         { letterSpacing: -40, index: 0, length: 444, fontColor: '#000000' },
                         {
