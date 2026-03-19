@@ -9578,16 +9578,15 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     textContent:
                         'Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by February 17, 2026. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.',
                     textSpans: [
-                        { letterSpacing: -40, index: 0, length: 444, fontColor: '#000000' },
                         {
                             letterSpacing: -40,
-                            index: 444,
-                            length: 21,
+                            index: 446,
+                            length: 23,
                             fontColor: '#FF6221',
                             underline: true,
                             hyperlink: {
                                 type: 'url',
-                                location: 'https://www.g2.com/categories/media-monitoring',
+                                location: 'https://drive.google.com/file/d/15QK5C_uWQzPNSMPwVma1n8FeeKG6fpt7/view?usp=drive_link',
                                 newTab: true,
                             },
                         },
@@ -19836,7 +19835,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     shape: 'square',
                     title: 'Square Shape',
                     x: 286,
-                    y: 1461,
+                    y: 1433,
                     width: 189,
                     height: 13,
                     border: { radius: 0, width: 3, color: '#FF6221' },

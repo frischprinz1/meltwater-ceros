@@ -3091,7 +3091,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     interactions: [
                         {
                             trigger: 'click',
-                            url: '../../experience-g2-pr-analytics/downloadable_pdf/G2-PR-Analytics-Winter-2026-Ebook.pdf',
+                            url: 'https://drive.google.com/file/d/1OO9GuLNcWi1zbbfJ2VMAHS1dk4saIL2T/view?usp=drive_link',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
@@ -10644,7 +10644,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     shape: 'square',
                     title: 'Square Shape',
                     x: 273,
-                    y: 1560,
+                    y: 1540,
                     width: 200,
                     height: 12,
                     border: { radius: 0, width: 3, color: '#FF6221' },
