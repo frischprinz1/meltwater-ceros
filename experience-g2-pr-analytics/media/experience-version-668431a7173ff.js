@@ -10692,7 +10692,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     height: 140,
                     contentType: 'image/png',
                     pasteFromCenter: false,
-                    border: { radius: 10 },
+                    border: { radius: 1 },
                     id: '632cc9d7b093c',
                     fixedPosition: false,
                     preserveAspectRatio: true,
