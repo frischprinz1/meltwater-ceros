@@ -9580,13 +9580,13 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                     textSpans: [
                         {
                             letterSpacing: -40,
-                            index: 446,
+                            index: 443,
                             length: 23,
                             fontColor: '#FF6221',
                             underline: true,
                             hyperlink: {
                                 type: 'url',
-                                location: 'https://drive.google.com/file/d/15QK5C_uWQzPNSMPwVma1n8FeeKG6fpt7/view?usp=drive_link',
+                                location: 'https://drive.google.com/file/d/1NG0EIViMLYdGA1pF9MMcAKo9yH1yf_SF/view?usp=drive_link',
                                 newTab: true,
                             },
                         },

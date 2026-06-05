@@ -3091,7 +3091,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
                     interactions: [
                         {
                             trigger: 'click',
-                            url: 'https://drive.google.com/file/d/1OO9GuLNcWi1zbbfJ2VMAHS1dk4saIL2T/view?usp=drive_link',
+                            url: 'https://drive.google.com/file/d/1gsIDrFGwUmgqXngfXIZvggATkWwgWZ_Z/view?usp=drive_link',
                             urlOpenInNewWindow: true,
                             action: 'url',
                         },
