@@ -9586,7 +9586,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                             underline: true,
                             hyperlink: {
                                 type: 'url',
-                                location: 'https://drive.google.com/file/d/1NG0EIViMLYdGA1pF9MMcAKo9yH1yf_SF/view?usp=drive_link',
+                                location: 'https://drive.google.com/file/d/1pivNNr07lj_MZaonVJTeJYdEKe3lNEhz/view?usp=drive_link',
                                 newTab: true,
                             },
                         },
