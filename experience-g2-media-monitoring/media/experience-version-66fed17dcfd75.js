@@ -9829,7 +9829,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                 hyperlink: {
                   type: "url",
                   location:
-                    "https://drive.google.com/file/d/1pivNNr07lj_MZaonVJTeJYdEKe3lNEhz/view?usp=drive_link",
+                    "https://drive.google.com/file/d/1tKqjjomHjOglFfVqub_RmpWV9izlFj9M/view?usp=drive_link",
                   newTab: true,
                 },
               },
