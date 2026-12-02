@@ -24503,7 +24503,8 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
           },
           {
             id: "/v1/account/meltwater/images/2024-08-20-81830f71163e553cf779154852ab4d76-processed-svg-socialmediasuites-leader-enterprise-lead-svg",
-            url: "media/winter_2027/MediaMonitoring_BestRelationship_Mid-Market_Total.svg",
+            // url: "media/winter_2027/MediaMonitoring_BestRelationship_Mid-Market_Total.svg",
+            url: "media/winter_2027/MediaMonitoring_Leader_Leader.svg",
             original: { width: 94, height: 122 },
             mimetype: "image/svg+xml",
           },
@@ -24533,7 +24534,8 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
           },
           {
             id: "/v1/account/meltwater/images/2024-08-20-d1d496b33e63eccb9a54d79bb30110ac-processed-svg-socialmediasuites-leader-enterprise-lead-svg",
-            url: "media/winter_2027/MediaMonitoring_BestRelationship_Mid-Market_Total.svg",
+            // url: "media/winter_2027/MediaMonitoring_BestRelationship_Mid-Market_Total.svg",
+            url: "media/winter_2027/MediaMonitoring_Leader_Leader.svg",
             original: { width: 94, height: 122 },
             mimetype: "image/svg+xml",
           },
