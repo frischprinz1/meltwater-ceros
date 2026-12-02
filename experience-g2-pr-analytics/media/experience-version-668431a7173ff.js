@@ -3148,7 +3148,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
             interactions: [
               {
                 trigger: "click",
-                url: "https://drive.google.com/file/d/1X9QzjyFbZEk2Pj4yB9KSOBgt2oxdyuO9/view?usp=drive_link",
+                url: "https://drive.google.com/file/d/130jgresDXo2c9CzBZB_Q9ZZfniKJnI8y/view?usp=drive_link",
                 urlOpenInNewWindow: true,
                 action: "url",
               },
@@ -5173,7 +5173,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
             transition: null,
             htmlTag: "p",
             textContent:
-              "Products shown on the Grid\u00ae for PR Analytics have received a minimum \nof 10 reviews/ratings in data gathered by April 28, 2026. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, \nseller size, and social impact) \nand placed into four categories \non the Grid\u00ae: Leader, Higher \nPerformer, Contender, and Niche.\n",
+              "Products shown on the Grid\u00ae for PR Analytics have received a minimum \nof 10 reviews/ratings in data gathered by November 03, 2026. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, \nseller size, and social impact) \nand placed into four categories \non the Grid\u00ae: Leader, Higher \nPerformer, Contender, and Niche.\n",
             textSpans: [{ letterSpacing: -20, index: 0, length: 370 }],
             defaultSpan: {
               fontColor: "#4C4D4F",
@@ -10876,7 +10876,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
             shape: "square",
             title: "Square Shape",
             x: 273,
-            y: 1542,
+            y: 1525,
             width: 200,
             height: 10,
             border: { radius: 0, width: 3, color: "#FF6221" },

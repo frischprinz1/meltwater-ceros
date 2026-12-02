@@ -9818,7 +9818,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
             transition: null,
             htmlTag: "p",
             textContent:
-              "Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by April 28, 2026. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.",
+              "Products shown on the Grid\u00ae for Media Monitoring have received a minimum of 10 reviews/ratings in data gathered by November 03, 2026. Products are ranked by customer satisfaction (based on user reviews) and market presence (based on market share, seller size, and social impact) and placed into four categories on the Grid\u00ae: Leader, High Performer, Contender, Niche. To view the Media Monitoring Grid\u00ae with the most recent data, please visit the Media Monitoring page.",
             textSpans: [
               {
                 letterSpacing: -40,
@@ -9829,7 +9829,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
                 hyperlink: {
                   type: "url",
                   location:
-                    "https://drive.google.com/file/d/1tKqjjomHjOglFfVqub_RmpWV9izlFj9M/view?usp=drive_link",
+                    "https://drive.google.com/file/d/1dYvJP7NDtS-QehB5p-Dg474jMQ_APp67/view?usp=sharing",
                   newTab: true,
                 },
               },
@@ -20399,7 +20399,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_66fed17
             shape: "square",
             title: "Square Shape",
             x: 286,
-            y: 1453,
+            y: 1425,
             width: 189,
             height: 17,
             border: { radius: 0, width: 3, color: "#FF6221" },
