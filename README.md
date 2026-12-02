@@ -10,7 +10,7 @@ Authenticate wrangler to Cloudflare:
 
 then deploy with:
 
-`npx wrangler pages deploy . --project-name=meltwater-experience`
+`npx wrangler pages deploy . --project-name=meltwater-ceros-new`
 
 There's also an alias `wd` that you can use instead of `npx wrangler pages deploy`
 
