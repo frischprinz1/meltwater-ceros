@@ -2389,7 +2389,7 @@ loadDocVersion_v1_account_meltwater_document_versions_experience_version_668431a
               variantGuid: "Uploaded|61179c94-25f8-11ec-89a1-0ea95f2d8915",
             },
             textSpans: [{ letterSpacing: 15, index: 0, length: 25 }],
-            textContent: "G2 Report | FALL 2026",
+            textContent: "G2 Report | WINTER 2027",
             justify: "left",
             leading: 24,
             border: [],
